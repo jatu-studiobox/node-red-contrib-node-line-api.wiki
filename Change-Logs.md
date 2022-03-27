@@ -29,8 +29,8 @@
 * Re-structures project folder
 
 **Version 0.6.0**
-* Fix LINE Notify node. Change to use 'payload' property instead of 'message'. See [help](#Help) for more detail.
-* Fix LINE Notify node. Properties 'useImageUrl', 'useImageFile' and 'useSticker' change to 'no mandatory'. See [help](#Help) for more detail.
+* Fix LINE Notify node. Change to use 'payload' property instead of 'message'.
+* Fix LINE Notify node. Properties 'useImageUrl', 'useImageFile' and 'useSticker' change to 'no mandatory'.
 * Fix LINE Notify node. Fix examples for support new changing.
 * Change help.
 
