@@ -6,6 +6,7 @@ This configuration node is for sharing LINE Messaging API configuration values t
 3. In Node-RED, add a LINE Messaging API Channel Node in workspace.
 4. In each LINE Messaging API Channel Node, there is an integrated LINE Messaging API Configuration Node.
 5. Input LINE Messaging API configuration values.
+
 ![Integrated in each LINE Messaging Nodes](https://user-images.githubusercontent.com/43282496/160279863-787a3032-45d4-4559-9fce-4c8b061fa753.png)
 
 ![Once configuration](https://user-images.githubusercontent.com/43282496/160279758-4692dcd6-821d-447e-8b8d-f7bddea5a441.png)
