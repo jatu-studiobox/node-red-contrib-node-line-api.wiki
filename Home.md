@@ -10,7 +10,7 @@
 * LINE Messaging API Multicast Message
 * LINE Messaging API Broadcast Message
 * LINE Messaging API Reply Message
-* [LINE Messaging API Configuration]()
+* [LINE Messaging API Configuration](./LINE-Messaging-API-Configuration-Node)
 * LINE Webhook, hook message events from LINE API Channel
 * LINE replyToken Provider
 
