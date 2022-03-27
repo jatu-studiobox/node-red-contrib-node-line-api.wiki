@@ -1,11 +1,9 @@
 **LINE API nodes** for NODE-RED, include LINE Notify and LINE Messaging API, for easy to interact with LINE application.
 
-**LINE API nodes in package**
-
-#### LINE Notify API
+#### LINE Notify API Nodes
 * [LINE Notify API node](./LINE-Notify-API-Node)
 
-#### LINE Messaging API
+#### LINE Messaging API Nodes
 * LINE Messaging API Push Message
 * LINE Messaging API Multicast Message
 * LINE Messaging API Broadcast Message
