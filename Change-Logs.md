@@ -1,3 +1,6 @@
+**Version 0.8.2**
+* Edited and re-organized documents and helps.
+
 **Version 0.8.1**
 * Add new LINE replyToken Provider Node. Easy to reply message after get Message Events from Webhook.
 
