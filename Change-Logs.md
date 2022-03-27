@@ -1,0 +1,43 @@
+**Version 0.8.1**
+* Add new LINE replyToken Provider Node. Easy to reply message after get Message Events from Webhook.
+
+**Version 0.8.0**
+* Add new LINE Messaging API Configuration Node for sharing configuration between nodes.
+* Modify all LINE Messaging API Nodes to use Messaging API Configuration Node instead of input Channel Access Token and Channel Secret each node.
+* Fix all LINE Messaging API Nodes examples to support using Messaging API Configuration Node
+
+**Version 0.7.6**
+* Add new LINE Messaging API, Node Reply Message
+
+**Version 0.7.5**
+* Add new LINE Webhook Node
+
+**Version 0.7.4**
+* Add new LINE Messaging API, Node Broadcast Message
+* Fix node help usage
+* Fix bug not send parameter disable notifaction in multicast and push node
+
+**Version 0.7.3**
+* Add new LINE Messaging API, Node Multicast Message
+
+**Version 0.7.1**
+* Edit display nodes in palette
+* Edit node desciption in help
+
+**Version 0.7.0**
+* Add new LINE Messaging API, Node Push Message
+* Re-structures project folder
+
+**Version 0.6.0**
+* Fix LINE Notify node. Change to use 'payload' property instead of 'message'. See [help](#Help) for more detail.
+* Fix LINE Notify node. Properties 'useImageUrl', 'useImageFile' and 'useSticker' change to 'no mandatory'. See [help](#Help) for more detail.
+* Fix LINE Notify node. Fix examples for support new changing.
+* Change help.
+
+**Version 0.5.3**
+* Fix upload image, check existing image file
+* Add example flows for LINE Notify API
+* Add bugs URL supplied
+* Add something in package.json
+* Fix README 
+* Remove none use packages
