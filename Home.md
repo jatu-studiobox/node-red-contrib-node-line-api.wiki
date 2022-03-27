@@ -1,4 +1,4 @@
-**LINE API nodes** for NODE-RED, include LINE Notify and LINE Messaging API, for easy to interact with LINE application.
+**LINE API nodes** for Node-RED, include LINE Notify and LINE Messaging API, for easy to interact with LINE application.
 
 #### LINE Notify API Nodes
 * [LINE Notify API Node](./LINE-Notify-API-Node)
