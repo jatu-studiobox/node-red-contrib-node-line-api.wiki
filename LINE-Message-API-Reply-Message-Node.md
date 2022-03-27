@@ -1,0 +1,50 @@
+NODE-RED node for reply message to LINE Messaging API channel.
+
+#### Usage
+
+1. Create LINE Messaging API Channel in LINE Developer console.
+2. Obtain a Channel Access Token and Channel Secret from your created LINE Messaging API Channel.
+3. Add Messaging API Channel to LINE application.
+4. Initiate webhook node at Node-RED flow.
+5. Configure LINE Messaging API Channel Access Token and Channel Secret in Webhook Node.
+6. Run workflow.
+7. Bind webhook URL at LINE Messaging API Channel in LINE Developer console by using URL LINE Webhook node URL (full URL).
+8. Send message from added Messaging API Channel (LINE BOT) at LINE App.
+9. Found Reply Token from request at message events object.
+10. Configure LINE Messaging API Channel Access Token and Channel Secret in Reply Message Node.
+11. Setup Node mode
+* Use/Don't use messeage data from wired node.
+* Use/Don't use Reply Token from wired node.
+12. Setup other notify options
+13. Run workflow
+14. Check result.
+
+#### Input
+Using *msg* object.
+
+| Property       | Mandatory                                                 | Type           | Description |
+| -------------- |:---------------------------------------------------------:|:--------------:| ----------- |
+| replyToken     | No (*Yes, if select 'Use Reply Token from wired node'*)   | string         | Specified Reply Token value for reply message to. |
+| messageType    | No (*Yes, if select 'Use Message data from wired node'*)  | int            | *0* : for normal text message for push message.<br />*1* : for custom message format for push message. |
+| payload        | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* for normal text message<br/>Type *JSON* for custom message format<br/>Node push message check payload type at runtime |
+
+#### Output
+Using *msg* object.
+
+Output success - status = 0, payload = Push message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+
+Output Fail - status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
+
+| Property          | Type        | Description |
+| ----------------- |:-----------:| ----------- |
+| status            | number      | Result status code |
+| payload           | string      | Result status message |
+
+#### More details
+Obtain LINE Messaging API Channel Access Token at your LINE Messaging API Channel.
+
+See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
+
+Custom message format can see more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
+
+Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
