@@ -12,7 +12,7 @@
 * [LINE Messaging API Reply Message](./LINE-Message-API-Reply-Message-Node)
 * [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
 * [LINE Webhook Node](./LINE-Webhook-Node)
-* LINE ReplyToken Provider Node
+* [LINE ReplyToken Provider Node](./LINE-ReplyToken-Provider-Node)
 
 #### Change Logs
 [See change logs detail](./Change-Logs)
