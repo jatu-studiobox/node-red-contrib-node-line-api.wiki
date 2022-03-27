@@ -2,10 +2,10 @@
 
 **LINE API nodes in package**
 
-##### LINE Notify API
+#### LINE Notify API
 * [LINE Notify API node](./LINE-Notify-API-Node)
 
-##### LINE Messaging API
+#### LINE Messaging API
 * LINE Messaging API Push Message
 * LINE Messaging API Multicast Message
 * LINE Messaging API Broadcast Message
@@ -14,5 +14,5 @@
 * LINE Webhook, hook message events from LINE API Channel
 * LINE replyToken Provider
 
-##### Change Logs
+#### Change Logs
 See details
