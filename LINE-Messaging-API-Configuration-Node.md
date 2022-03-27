@@ -1,6 +1,6 @@
 This configuration node is for sharing LINE Messaging API configuration values to LINE Messaging API Node group, while configure values once time. It had be integrated with each LINE Messaging API Nodes.
 
-![Integrated with each LINE Messaging API Configuration Node](https://user-images.githubusercontent.com/43282496/160279337-2606c726-6a8f-447d-9705-f09c4292222e.png)
+![Integrated in each LINE Messaging Nodes](https://user-images.githubusercontent.com/43282496/160279863-787a3032-45d4-4559-9fce-4c8b061fa753.png)
 
 ![Once configuration](https://user-images.githubusercontent.com/43282496/160279758-4692dcd6-821d-447e-8b8d-f7bddea5a441.png)
 
