@@ -13,4 +13,4 @@
 * LINE replyToken Provider
 
 #### Change Logs
-[See change logs detail](/Change-Logs)
+[See change logs detail](./Change-Logs)
