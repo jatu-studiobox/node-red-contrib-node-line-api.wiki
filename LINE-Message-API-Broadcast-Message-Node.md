@@ -1,0 +1,44 @@
+NODE-RED node for broadcast message to LINE Messaging API channel. You can use LINE Messaging API, broadcast message, through this Node.
+
+#### Usage
+
+1. Create LINE Messaging API Channel in LINE Developer console.
+2. Obtain a Channel Access Token from your created LINE Messaging API Channel.
+3. Add Messaging API Channel to LINE application.
+4. Configure LINE Messaging API Channel Access Token and Channel Secret in Broadcast Message Node.
+5. Setup Node mode
+* Use/Don't use message data from wired node.
+6. Setup other notify options
+7. Run workflow
+8. Check result.
+
+#### Input
+Using *msg* object.
+
+| Property          | Mandatory                                                 | Type           | Description |
+| ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
+| messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | int            | *0* : for normal text message for broadcast message.<br />*1* : for custom message format for broadcast message. |
+| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* for normal text message<br/>Type *JSON* for custom message format<br/>Node broadcast message check payload type at runtime |
+
+#### Output
+Using *msg* object.
+
+Output success - status = 0, payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+
+Output Fail - status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
+
+| Property          | Type        | Description |
+| ----------------- |:-----------:| ----------- |
+| status            | number      | Result status code |
+| payload           | string      | Result status message |
+
+#### More details
+Obtain LINE Messaging API Channel Access Token at your LINE Messaging API Channel.
+
+See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-broadcast-message">LINE Messaging API (Broadcast Message) Document</a>.
+
+Custom message format can see more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
+
+For more information, see <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/emoji-list/">List of available LINE emojis.</a>
+
+Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
