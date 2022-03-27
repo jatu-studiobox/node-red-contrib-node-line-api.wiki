@@ -1,3 +1,5 @@
+![Configuration Node](https://user-images.githubusercontent.com/43282496/160284601-f08f3ae6-5aa7-40d6-a438-646b72698a93.png)
+
 This configuration node is for sharing LINE Messaging API configuration values to LINE Messaging API Node group, while configure values once time. It had be integrated with each LINE Messaging API Nodes.
 
 #### Usage
@@ -12,6 +14,8 @@ This configuration node is for sharing LINE Messaging API configuration values t
 ![Once configuration](https://user-images.githubusercontent.com/43282496/160279758-4692dcd6-821d-447e-8b8d-f7bddea5a441.png)
 
 6. If you add more LINE Messaging API Channel Nodes in your workspace, you can suddenly select from configuration list.
+
+![shared configuration](https://user-images.githubusercontent.com/43282496/160284627-b0c0c748-fc10-4d40-bcbe-6618673225c6.png)
 
 #### More details
 Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
