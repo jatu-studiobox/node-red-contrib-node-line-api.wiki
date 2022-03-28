@@ -17,7 +17,7 @@
 * [LINE ReplyToken Provider Node](./LINE-ReplyToken-Provider-Node)
 
 ## Create LINE Notify
-Create LINE Notify at [LINE Notify](https://notify-bot.line.me/).
+Create LINE Notify at [LINE Notify](https://notify-bot.line.me/) official website.
 
 ## How do you to start LINE Messaging API?
 Use this official document [Getting started with the Messaging API](https://developers.line.biz/en/docs/messaging-api/getting-started/) to create your own LINE Messaging API.
