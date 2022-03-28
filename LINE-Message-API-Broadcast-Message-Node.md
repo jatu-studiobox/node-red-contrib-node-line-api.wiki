@@ -12,9 +12,9 @@ NODE-RED node for broadcast message to LINE Messaging API channel. You can use L
 
 ![broadcast-config](https://user-images.githubusercontent.com/43282496/160432170-ff8fcfc7-c881-4f21-8271-31aaface2fd5.png)
 
-5. Setup Node values
+6. Setup Node values
 
-⋅⋅* **Use/Don't use message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
+..* **Use/Don't use message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
 
 ![broadcast-setup](https://user-images.githubusercontent.com/43282496/160443116-8eaa5336-6d72-4f08-9e65-5af8dfb7a4e8.png)
 
