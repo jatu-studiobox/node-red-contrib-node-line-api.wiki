@@ -32,7 +32,7 @@ When setup node values to *use message data from wired node*, it uses *msg* obje
 | Property          | Mandatory                                                 | Type           | Description |
 | ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
 | messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | int            | *0* : for normal text message for broadcast message.<br />*1* : for custom message format for broadcast message. |
-| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* for normal text message<br/>Type *JSON* for custom message format<br/>Node broadcast message check payload type at runtime |
+| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* : for normal text message<br/>Type *JSON* : for custom message format<br/>Node broadcast message check payload type at runtime |
 
 #### Output
 Using *msg* object.
