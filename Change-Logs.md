@@ -1,3 +1,6 @@
+**Version 0.8.3**
+* Add links official LINE Notify and LINE Messaging API to README.
+
 **Version 0.8.2**
 * Edited and re-organized documents and helps.
 
