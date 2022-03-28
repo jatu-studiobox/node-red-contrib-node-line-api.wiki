@@ -16,6 +16,8 @@ NODE-RED node for broadcast message to LINE Messaging API channel. You can use L
 
 ![broadcast-setup](https://user-images.githubusercontent.com/43282496/160443116-8eaa5336-6d72-4f08-9e65-5af8dfb7a4e8.png)
 
+⋅⋅* **Use/Don't use message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
+
 <ul>
 <li><b>Use/Don't use message data from wired node</b>. If use message data from wired node, it does not use message type and message content from Node Input.</li>
 <li><b>Message Type</b>, Normal Text (string format) or Custom Message Format (JSON format)</li>
@@ -37,17 +39,17 @@ When setup node values to *use message data from wired node*, it uses *msg* obje
 #### API Output
 Result from broatcast message by using *msg* object. 
 
+| Property          | Type        | Description |
+| ----------------- |:-----------:| ----------- |
+| status            | number      | Result status code |
+| payload           | string      | Result status message |
+
 * Output success case
 > status = 0, payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
 
 Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE response. 
 
 Output Fail - status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
-
-| Property          | Type        | Description |
-| ----------------- |:-----------:| ----------- |
-| status            | number      | Result status code |
-| payload           | string      | Result status message |
 
 #### More details
 Obtain LINE Messaging API Channel Access Token at your LINE Messaging API Channel.
