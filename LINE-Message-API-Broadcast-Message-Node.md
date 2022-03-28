@@ -41,20 +41,20 @@ Result from broatcast message by using *msg* object.
 | payload           | string      | Result status message |
 
 * Output success case
-> status = 0, payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+> status = 0
+> payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
 
-Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE response. 
+*Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE response.*
 
 * Output Fail case
-> status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
+> status = *&lt;Error Number&gt;*
+> payload = *&lt;Error message&gt;*
 
 ### More details
-Obtain LINE Messaging API Channel Access Token at your LINE Messaging API Channel.
-
 See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-broadcast-message">LINE Messaging API (Broadcast Message) Document</a>.
 
-Custom message format can see more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
+See more details about **Custom message format** at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
 
-For more information, see <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/emoji-list/">List of available LINE emojis.</a>
+See more details <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/emoji-list/">List of available LINE emojis.</a>
 
 Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
