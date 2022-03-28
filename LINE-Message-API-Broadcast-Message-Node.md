@@ -8,8 +8,13 @@ NODE-RED node for broadcast message to LINE Messaging API channel. You can use L
 2. Obtain a Channel Access Token from your created LINE Messaging API Channel.
 3. Add Messaging API Channel to LINE application.
 4. Configure LINE Messaging API Channel Access Token and Channel Secret in Broadcast Message Node.
+
+![broadcast-config](https://user-images.githubusercontent.com/43282496/160432170-ff8fcfc7-c881-4f21-8271-31aaface2fd5.png)
+
 5. Setup Node mode
+
 * Use/Don't use message data from wired node.
+
 6. Setup other notify options
 7. Run workflow
 8. Check result.
