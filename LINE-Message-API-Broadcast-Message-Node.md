@@ -1,4 +1,4 @@
-* ![broadcast-node](https://user-images.githubusercontent.com/43282496/160420394-2e881a95-ffbd-478b-afc8-e6f5291c860c.png)
+![broadcast-node](https://user-images.githubusercontent.com/43282496/160420394-2e881a95-ffbd-478b-afc8-e6f5291c860c.png)
 
 NODE-RED node for broadcast message to LINE Messaging API channel. You can use LINE Messaging API, broadcast message, through this Node.
 
