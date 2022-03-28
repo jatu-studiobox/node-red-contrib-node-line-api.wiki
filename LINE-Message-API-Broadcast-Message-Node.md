@@ -17,10 +17,10 @@ NODE-RED node for broadcast message to LINE Messaging API channel. You can use L
 ![broadcast-setup](https://user-images.githubusercontent.com/43282496/160443116-8eaa5336-6d72-4f08-9e65-5af8dfb7a4e8.png)
 
 <ul>
-<li>**Use/Don't use message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.</li>
-<li>**Message Type**, Normal Text (string format) or Custom Message Format (JSON format)</li>
-<li>**Message**, message for broadcast.</li>
-<li>**Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.</li>
+<li><b>Use/Don't use message data from wired node</b>. If use message data from wired node, it does not use message type and message content from Node Input.</li>
+<li><b>Message Type</b>, Normal Text (string format) or Custom Message Format (JSON format)</li>
+<li><b>Message</b>, message for broadcast.</li>
+<li><b>Disabled Push Notification</b>, the user does/doesn't receive push notification when the message is sent.</li>
 </ul>
 
 6. Run workflow.
