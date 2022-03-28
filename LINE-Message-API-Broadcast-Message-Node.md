@@ -44,7 +44,7 @@ Result from broatcast message by using *msg* object.
 > status = 0
 > payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
 
-*Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE response.*
+*Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE Messaging API response.*
 
 * Output Fail case
 > status = *&lt;Error Number&gt;*
