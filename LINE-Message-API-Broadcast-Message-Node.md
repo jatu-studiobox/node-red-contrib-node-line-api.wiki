@@ -39,6 +39,7 @@ Result from broatcast message by using *msg* object.
 
 * Output success case
 > status = 0, payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+
 Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE response. 
 
 Output Fail - status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
