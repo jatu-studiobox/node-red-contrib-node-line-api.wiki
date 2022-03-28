@@ -32,12 +32,14 @@ When setup node values to *use message data from wired node*, it uses *msg* obje
 | Property          | Mandatory                                                 | Type           | Description |
 | ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
 | messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | int            | *0* : for normal text message for broadcast message.<br />*1* : for custom message format for broadcast message. |
-| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* : for normal text message<br/>Type *JSON* : for custom message format<br/>Node broadcast message check payload type at runtime |
+| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* : for normal text message<br/>Type *JSON* : for custom message format<br/>Node broadcast message validate payload at runtime |
 
-#### Output
-Using *msg* object.
+#### API Output
+Result from broatcast message by using *msg* object. 
 
-Output success - status = 0, payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+* Output success case
+> status = 0, payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE response. 
 
 Output Fail - status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
 
