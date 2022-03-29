@@ -1,4 +1,4 @@
-### Solution
+### Solutions
 
 1. By Default, after you created LINE Messaging API Channel, there is *your LINE account's user ID* to use this to send yourself test messages with the Messaging API. 
 
