@@ -20,53 +20,61 @@ NODE-RED node for multicast message to LINE Messaging API channel. You can use L
 
 7. Setup Node values
 
+![multicast-destination](https://user-images.githubusercontent.com/43282496/160611034-757e46c3-52a5-44c0-b967-f9eb4e6c6a03.png)
+
  * **Use/Don't use ID list from wired node**. If use ID list from wired node, it does not use destinatin ID list from Node Input.
 
  * **Desitnation IDs**. Specified destination ID list for multicast message.
 
-![multicast-destination](https://user-images.githubusercontent.com/43282496/160611034-757e46c3-52a5-44c0-b967-f9eb4e6c6a03.png)
+![multicast-message-notification](https://user-images.githubusercontent.com/43282496/160611340-c4910436-7f76-4033-9ddb-92dea5436228.png)
 
  * **Use/Don't use message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
  * **Message Type**, Normal Text (`string`) or Custom Message Format (`JSON`)
- * **Message**, message for broadcast.
+ * **Message**, message for multicast.
  * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
-![multicast-message-notification](https://user-images.githubusercontent.com/43282496/160611340-c4910436-7f76-4033-9ddb-92dea5436228.png)
+8. Run workflow
 
-8. Setup other notify options
+9. Check result.
 
-9. Run workflow
+### API Input
 
-10. Check result.
-
-#### Input
-Using *msg* object.
+When setup node values to *Use ID list from wired node*, it uses *msg* object instead node input.
 
 | Property          | Mandatory                                                 | Type           | Description |
 | ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
-| destinations      | No (*Yes, if select 'Use ID list from wired node'*)       | String []      | Specified destination ID list for multicast message to |
-| messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | int            | *0* : for normal text message for multicast message.<br />*1* : for custom message format for multicast message. |
-| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* for normal text message<br/>Type *JSON* for custom message format<br/>Node multicast message check payload type at runtime |
+| destinations      | No (*Yes, if select 'Use ID list from wired node'*)       | `String []`    | Specified destination ID list for multicast message to  |
 
-#### Output
-Using *msg* object.
+When setup node values to *Use message data from wired node*, it uses *msg* object instead node input.
 
-Output success - status = 0, payload = Multicast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+| Property          | Mandatory                                                 | Type               | Description |
+| ----------------- |:---------------------------------------------------------:|:------------------:| ----------- |
+| messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | `int`              | `0` : for normal text message for multicast message.<br />*1* : for custom message format for multicast message. |
+| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string` or `JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload multicast message is validated at runtime. |
 
-Output Fail - status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
+### API Output
+Result from multicast message by using *msg* object. 
 
-| Property          | Type        | Description |
-| ----------------- |:-----------:| ----------- |
-| status            | number      | Result status code |
-| payload           | string      | Result status message |
+| Property          | Type          | Description |
+| ----------------- |:-------------:| ----------- |
+| status            | `number`      | Result status code |
+| payload           | `string`      | Result status message |
 
-#### More details
-Obtain LINE Messaging API Channel Access Token at your LINE Messaging API Channel.
+* Output success case
+> status = 0
+> payload = Broadcast message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
 
-See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-multicast-message">LINE Messaging API (Multicast Message) Document</a>.
+*Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE Messaging API response.*
 
-Custom message format can see more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
+* Output Fail case
+> status = *&lt;Error Number&gt;*
+> payload = *&lt;Error message&gt;*
 
-For more information, see <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/emoji-list/">List of available LINE emojis.</a>
+### Examples
+After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-multicast-message-examples'.
 
-Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
+### More details
+* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-multicast-message">LINE Messaging API (Multicast Message) Document</a>.
+* See more details about **Custom message format** at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
+* See more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/emoji-list/">List of available LINE emojis</a>.
+* Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
