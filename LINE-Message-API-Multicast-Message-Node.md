@@ -43,14 +43,14 @@ When setup node values to *Use ID list from wired node*, it uses *msg* object in
 
 | Property          | Mandatory                                                 | Type           | Description |
 | ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
-| destinations      | No (*Yes, if select 'Use ID list from wired node'*)       | `String []`    | Specified destination ID list for multicast message to  |
+| destinations      | No (*Yes, if select 'Use ID list from wired node'*)       | `String[]`    | Specified destination ID list for multicast message to  |
 
 When setup node values to *Use message data from wired node*, it uses *msg* object instead node input.
 
 | Property          | Mandatory                                                 | Type               | Description |
 | ----------------- |:---------------------------------------------------------:|:------------------:| ----------- |
 | messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | `int`              | `0` : for normal text message for multicast message.<br />*1* : for custom message format for multicast message. |
-| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string` or `JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload multicast message is validated at runtime. |
+| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string`<br/>or<br/>`JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload multicast message is validated at runtime. |
 
 ### API Output
 Result from multicast message by using *msg* object. 
