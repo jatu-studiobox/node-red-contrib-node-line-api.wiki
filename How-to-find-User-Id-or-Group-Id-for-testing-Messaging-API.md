@@ -18,30 +18,32 @@
 
   * Step 1, follow [LINE Webhook Node](./LINE-Webhook-Node) document.
 
-  * Step 2, see got Messaging Events result from LINE Webhook Node.
+  * Step 2, see got Messaging Events result from LINE Webhook Node, by debugging `msg.payload` value from LINE Webhook Node output.
 
 ```
 {
-    "destination":"U67450bfa2b845cf07c77aecfdbd9c62b",
+    "destination":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
     "events":[
         {
             "type":"message",
             "message":{
                 "type":"text",
-                "id":"15827322509223",
+                "id":"999999999",
                 "text":"Test"
             },
             "timestamp":1648554439066,
             "source":{
                 "type":"user",
-                "userId":"Ue69fc5a3b124cb19ea743070030f2213"
+                "userId":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
             },
-            "replyToken":"c1ca79e214a647948b4388996d392939",
+            "replyToken":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
             "mode":"active"
         }
     ]
 }
 ```
+
+Now you can got `userId` value from response LINE Messaging Events. Moreover, if you test send message from LINE Group, you can got `groupId` too.
 
 ### More details
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhook-event-objects">Webhook Event Objects</a>.
