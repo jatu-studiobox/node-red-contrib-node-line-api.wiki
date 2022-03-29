@@ -1,7 +1,10 @@
 NODE-RED node for sending message notification to LINE Notify. You can use LINE notify API through this Node, include uploading image file.
 
-#### Usage
-1. Obtain an Access Token at <a href="https://notify-bot.line.me/" target="_blank">LINE Notify</a>. Then, setup Access Token at LINE Notify API Node.
+### Usage
+1. Obtain an Access Token at <a href="https://notify-bot.line.me/" target="_blank">LINE Notify</a>. Create LINE Notify at <a href="https://notify-bot.line.me/" target="_blank">LINE Notify</a> official website.
+
+
+Then, setup Access Token at LINE Notify API Node.
 2. Setup Node mode
 * Node-self data - Input notify data by Node UI
 * External Node data - Receive data from outside Node. See "Node API" below.
