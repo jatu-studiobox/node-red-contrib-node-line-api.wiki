@@ -42,7 +42,7 @@ When setup node values to **'Use ID data from wired node'**, it uses `msg` objec
 
 | Property          | Mandatory                                                 | Type             | Description |
 | ----------------- |:---------------------------------------------------------:|:----------------:| ----------- |
-| destinationId     | No (*Yes, if select 'Use ID data from wired node'*)       | `string`         | Specified destination ID for push message |
+| destinationId     | No (*Yes, if select 'Use ID data from wired node'*)       | `string`         | Specified destination ID for push message to |
 
 When setup node values to **'Use message data from wired node'**, it uses `msg` object instead node input.
 
