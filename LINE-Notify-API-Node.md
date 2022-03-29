@@ -21,7 +21,8 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
  * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
-    * **Don't use external data** case, 
+5. **Don't use external data** **case**, it use data from input below.
+
 ![notify-message-tab](https://user-images.githubusercontent.com/43282496/160655246-b1eb473a-60d1-4391-9af2-dde1b5015d5a.png)
 
  * **Message**. Notification message.
