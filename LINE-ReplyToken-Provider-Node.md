@@ -25,7 +25,7 @@ Result from ReplyToken Provider Node by using `msg` object.
 | replyToken  | `string`  | replyToken for using reply message |
 
 ### Examples
-After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-bot-replyToken-provider-examples'. It will be used in conjunction with [LINE Webhook Node](./LINE-Webhook-Node) and LINE Reply Message Node as well.
+After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-bot-replyToken-provider-examples'. It will be used in conjunction with [LINE Webhook Node](./LINE-Webhook-Node) and [LINE Reply Message Node](./LINE-Message-API-Reply-Message-Node) as well.
 
 ### More details
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
