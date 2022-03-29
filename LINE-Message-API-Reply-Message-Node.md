@@ -10,12 +10,18 @@ NODE-RED node for reply message to LINE Messaging API channel.
 
 3. Add Messaging API Channel to LINE application.
 
-4. Add LINE Message API Push Message Node in Node-RED workspace. Normally, LINE Message API Push Message Node use with [LINE Webhook Node]() for automatic reply. 
+4. Add LINE Message API Reply Message Node in Node-RED workspace. Normally, LINE Message API Reply Message Node use with [LINE Webhook Node](./LINE-Webhook-Node) for automatic reply when Webhook tricked. Morever, LINE Message API Reply Message Node uses `replyToken` for reply message. So, using LINE Message API Reply Message Node with [LINE Webhook Node](./LINE-Webhook-Node) are easier than use single LINE Message API Reply Message Node.
+
+5. Configure LINE Messaging API Channel Access Token and Channel Secret in Reply Message Node. See using [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
+
+![reply-config](https://user-images.githubusercontent.com/43282496/160636198-2f777b33-fdd9-44cb-89ea-638cefa14228.png)
+
 
 
 
 
 4. Find replyToken value for reply message. Go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) for finding by using 2nd Solution.
+
 
 4. Initiate webhook node at Node-RED flow.
 
