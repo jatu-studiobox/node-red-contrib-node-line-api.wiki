@@ -5,7 +5,7 @@ NODE-RED node for broadcast message to LINE Messaging API channel. You can use L
 ### Usage
 
 1. Create LINE Messaging API Channel in LINE Developer console. Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
-2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, LINE Message API Broadcast Message use only *Channel Access Token*, but [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node) require both *Channel Access Token* and *Channel Secret* for configuration).
+2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, LINE Message API Broadcast Message Node use only *Channel Access Token*, but [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node) require both *Channel Access Token* and *Channel Secret* for configuration).
 3. Add Messaging API Channel to LINE application.
 4. Add LINE Message API Broadcast Message Node in Node-RED workspace.
 5. Configure LINE Messaging API Channel Access Token and Channel Secret in Broadcast Message Node. See using [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
