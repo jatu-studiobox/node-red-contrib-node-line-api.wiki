@@ -25,8 +25,13 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
  * **Message**. Notification message.
 
+![notify-image](https://user-images.githubusercontent.com/43282496/160656646-ddb8a9bc-13bb-4456-a0a7-2a37366e6587.png)
 
+ * **Not use**. Not use image with LINE Notify.
 
+ * **Image URL**. Use image URL with LINE Notify.
+
+ * **Upload**. Use upload image with LINE Notify.
 
 3. Setup other notify options
 4. Run workflow
