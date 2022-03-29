@@ -21,10 +21,13 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
  * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
+![notify-message-tab](https://user-images.githubusercontent.com/43282496/160655246-b1eb473a-60d1-4391-9af2-dde1b5015d5a.png)
 
-2. Setup Node mode
-* Node-self data - Input notify data by Node UI
-* External Node data - Receive data from outside Node. See "Node API" below.
+ * **Message**. Notification message.
+
+
+
+
 3. Setup other notify options
 4. Run workflow
 5. Check result.
