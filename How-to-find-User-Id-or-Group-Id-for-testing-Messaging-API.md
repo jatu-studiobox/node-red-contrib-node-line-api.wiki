@@ -20,7 +20,28 @@
 
   * Step 2, see got Messaging Events result from LINE Webhook Node.
 
-
+```
+{
+    "destination":"U67450bfa2b845cf07c77aecfdbd9c62b",
+    "events":[
+        {
+            "type":"message",
+            "message":{
+                "type":"text",
+                "id":"15827322509223",
+                "text":"Test"
+            },
+            "timestamp":1648554439066,
+            "source":{
+                "type":"user",
+                "userId":"Ue69fc5a3b124cb19ea743070030f2213"
+            },
+            "replyToken":"c1ca79e214a647948b4388996d392939",
+            "mode":"active"
+        }
+    ]
+}
+```
 
 ### More details
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhook-event-objects">Webhook Event Objects</a>.
