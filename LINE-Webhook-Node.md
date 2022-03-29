@@ -29,7 +29,7 @@ LINE Webhook Node, the endpoint for LINE Messaging API channel. It hooks Message
 
 ![line-webhook-settings](https://user-images.githubusercontent.com/43282496/160599272-a3e9ab95-1f1a-4150-bafb-30f71ad57ef2.png)
 
-9. Test send message from already added Messaging API Channel in LINE application.
+9. Test send message from already added Messaging API Channel in LINE application at NO 4.
 10. Check result.
 
 ### API Output
