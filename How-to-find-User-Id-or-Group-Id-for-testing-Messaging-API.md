@@ -6,10 +6,10 @@
 
 ![qrcode](https://user-images.githubusercontent.com/43282496/160576077-d79a599d-c24c-4d17-90f4-9e6967ac5d22.png)
 
-  * Found your LINE account's user ID at *Basic Settings* tab
+  * Found your LINE account's user ID at *Basic Settings* tab, then title *'Your user ID'*.
 
 ![basic-settings-tab](https://user-images.githubusercontent.com/43282496/160574262-17a95980-056d-4d0e-a511-fc93369e8979.png)
 
 ![your-user-id](https://user-images.githubusercontent.com/43282496/160580918-e7ca6467-960c-456c-a0ce-9fac766a352b.png)
 
-2. There is an easy way to find it by using the Webhook Node to help. See [Example-get-User-Id-or-Group-Id-from-Message-Events](../Example-get-User-Id-or-Group-Id-from-Message-Events).
+2. There is an the other to find User Id or Group Id. By using Web
