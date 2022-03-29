@@ -7,7 +7,10 @@ LINE replyToken Provider Node is helper functional node (use for easy to reply).
 *Remark : If there are Message Events object more than one, LINE ReplyToken Provider Node do loop for extract Reply Token from each Message Event.*
 
 ### Usage
-1. Basic use, connected between LINE Webhook node and LINE Reply Message node.
+
+Basic use, connected between LINE Webhook node and LINE Reply Message node.
+
+![replytoken-conjunction](https://user-images.githubusercontent.com/43282496/160646770-271539a5-56c8-4adf-917f-44c51be7f6b2.png)
 
 ### API Input
 Using `msg` object.
