@@ -5,10 +5,13 @@ LINE Webhook Node, the endpoint for LINE Messaging API channel. It hooks Message
 ### Usage
 
 1. Create LINE Messaging API Channel in LINE Developer console. Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
-2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, LINE Webhook Node use only *Channel Secret*, but [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node) require both *Channel Access Token* and *Channel Secret* for configuration).
+2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, *LINE Webhook Node* use only *Channel Secret*, but [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node) require both *Channel Access Token* and *Channel Secret* for configuration).
 3. Add Messaging API Channel to LINE application.
 4. Initiate Webhook Node at Node-RED flow.
-5. Configure LINE Messaging API Channel Access Token and Channel Secret in Webhook Node.
+5. Configure LINE Messaging API Channel Access Token and Channel Secret in Webhook Node. See using [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
+
+![webhook-config](https://user-images.githubusercontent.com/43282496/160595329-b1178d4f-7b4f-415e-9f6f-74955c0073fe.png)
+
 6. Run workflow.
 7. Bind webhook URL at LINE Messaging API Channel in LINE Developer console by using URL LINE Webhook node URL (full URL).
 8. Send message from added Messaging API Channel (LINE BOT).
