@@ -10,7 +10,7 @@ NODE-RED node for multicast message to LINE Messaging API channel. You can use L
 
 3. Add Messaging API Channel to LINE application.
 
-4. Find User IDs or Group IDs for multicast message. Go to [How to find User Id or Group Id for testing Messaging API](./How-to-find-User-Id-or-Group-Id-for-testing-Messaging-API) for easy finding.
+4. Find User IDs or Group IDs for multicast message. Go to [How to find User Id or Group Id for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) for easy finding.
 
 5. Add LINE Message API Multicast Message Node in Node-RED workspace.
 
