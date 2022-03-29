@@ -13,7 +13,7 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
 4. Setup Node values
 
-![notify-useexternal](https://user-images.githubusercontent.com/43282496/160651299-237fd712-c92d-411f-b008-d29e8cbfc99e.png)
+![notify-useexternal](https://user-images.githubusercontent.com/43282496/160653198-bc8a0224-fa47-4762-b3d0-d1e731cad34b.png)
 
  * **Use/Don't use external data**. If use external data, it does not use data from Node Input.
 
