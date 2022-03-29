@@ -30,7 +30,7 @@ NODE-RED node for broadcast message to LINE Messaging API channel. You can use L
 8. Check result.
 
 ### API Input
-When setup node values to *use message data from wired node*, it uses *msg* object instead node input.
+When setup node values to *use message data from wired node*, it uses `msg` object instead node input.
 
 | Property          | Mandatory                                                 | Type             | Description |
 | ----------------- |:---------------------------------------------------------:|:----------------:| ----------- |
