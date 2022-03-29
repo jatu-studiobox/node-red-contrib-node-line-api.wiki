@@ -21,6 +21,7 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
  * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
+
 ![notify-message-tab](https://user-images.githubusercontent.com/43282496/160655246-b1eb473a-60d1-4391-9af2-dde1b5015d5a.png)
 
  * **Message**. Notification message.
@@ -33,6 +34,9 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
  * **Upload Image**. Use upload image with LINE Notify.
 
+![notify-sticker](https://user-images.githubusercontent.com/43282496/160658565-02fd50f9-a1a4-4444-adeb-45b1e130133d.png)
+
+ * **Use/Don't use Sticker**. If use sticker, it does not use data from Node Input.
 
 
 3. Setup other notify options
