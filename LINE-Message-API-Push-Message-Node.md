@@ -47,6 +47,7 @@ When setup node values to **'Use ID data from wired node'**, it uses `msg` objec
 When setup node values to **'Use message data from wired node'**, it uses `msg` object instead node input.
 
 | Property          | Mandatory                                                 | Type                       | Description |
+| ----------------- |:---------------------------------------------------------:|:--------------------------:| ----------- |
 | messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | `int`                      | `0` : for normal text message for push message.<br />`1` : for custom message format for push message. |
 | payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string`<br/>or<br/>`JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload push message is validated at runtime. |
 
