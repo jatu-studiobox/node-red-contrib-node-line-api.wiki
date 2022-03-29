@@ -23,7 +23,7 @@ LINE Webhook Node, the endpoint for LINE Messaging API channel. It hooks Message
 
   * Goto *Messaging API* tab, then title *'Webhook settings'*.
 
-    * *Webhook URL*. Using Full URL, e.g. `https://domain/TestWebhook`. (LINE Messaging API Webhook URL *require* use *https* protocol)
+    * *Webhook URL*. Using Full URL, e.g. `https://domain/TestWebhook`. (LINE Messaging API Webhook URL *requires https* protocol)
 
     * *Use webhook*. Enabled for using Webhook URL.
 
