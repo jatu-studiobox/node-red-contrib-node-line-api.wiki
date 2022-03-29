@@ -12,4 +12,4 @@
 
 ![your-user-id](https://user-images.githubusercontent.com/43282496/160580918-e7ca6467-960c-456c-a0ce-9fac766a352b.png)
 
-2. There is an the other to find User Id or Group Id by using Node-RED and [LINE Webhook Node](./LINE-Webhook-Node). This solution has a little complicate, but this solution make you to understand, how to use LINE Webhook Node.
+2. There is an the other to find User Id or Group Id by using Node-RED and [LINE Webhook Node](./LINE-Webhook-Node). This solution has a little complicate, but this solution make you to understand, how to use LINE Webhook Node interact with LINE Mesaging API.
