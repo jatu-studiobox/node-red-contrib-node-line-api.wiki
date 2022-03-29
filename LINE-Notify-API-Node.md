@@ -54,10 +54,10 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 ### API Input
 When setup node values to **'Use external data'**, it uses `msg` object instead node input.
 
-| Property          | Mandatory                                   | Type        | Description |
-| ----------------- |:-------------------------------------------:|:-----------:| ----------- |
-| payload           | Yes                                         | string      | 1000 characters max |
-| useImageUrl       | No (If not send, automated set to 'false')  | boolean     | *true* : Use image URL with LINE Notify. Additional *imageFullsizeUrl* and *imageThumbnailUrl* must be specified.<br />*false* : Not use image URL with LINE Notify.|
+| Property          | Mandatory                                   | Type          | Description |
+| ----------------- |:-------------------------------------------:|:-------------:| ----------- |
+| payload           | Yes                                         | `string`      | Notification message. 1000 characters max. |
+| useImageUrl       | No (If not send, automated set to 'false')  | `boolean`     | `true` : Use image URL with LINE Notify. Additional `imageFullsizeUrl` and `imageThumbnailUrl` must be specified.<br />`false` : Not use image URL with LINE Notify. |
 | imageFullsizeUrl  | No (*Yes, if useImageUrl is true*)          | string      | Image URL. Maximum size of 2048×2048px JPEG.  |
 | imageThumbnailUrl | No (*Yes, if useImageUrl is true*)          | string      | Image URL. Maximum size of 240×240px JPEG.    |
 | useImageFile      | No (If not send, automated set to 'false')  | boolean     | *true* : Upload a image file to the LINE server. Additional *imageFile* must be specified.<br />*false* : Not upload a image file to the LINE server.|
