@@ -12,7 +12,7 @@ This configuration node is for sharing LINE Messaging API configuration values t
 
 ![channel-access-token](https://user-images.githubusercontent.com/43282496/160589515-9d55cee4-0f8d-4bf1-9be5-a05f092d4874.png)
 
-  * In your LINE Messaging API channel, you can found *Channel Secret* at *Basic Settings* tab, then title *'Channel secret'*.
+  * In your LINE Messaging API channel, you can found *Channel Secret* at *Basic settings* tab, then title *'Channel secret'*.
 
 ![basic-settings-tab](https://user-images.githubusercontent.com/43282496/160574262-17a95980-056d-4d0e-a511-fc93369e8979.png)
 
