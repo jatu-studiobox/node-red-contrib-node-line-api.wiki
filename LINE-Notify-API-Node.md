@@ -37,19 +37,22 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
    * **Thumbnail URL**. Image URL of thumbnail image. Maximum size of 240×240px JPEG
 
- * **Upload Image**. Use upload a image file to the LINE server. Should be an absolute path to upload image file, e.g. C:\folder\image.jpg (Support .png and .jpg)
+ * **Upload Image**. Use upload a image file to the LINE server. Should be an absolute path to upload image file, e.g. `C:\folder\image.jpg` (Support .png and .jpg)
 
 ![notify-sticker](https://user-images.githubusercontent.com/43282496/160658565-02fd50f9-a1a4-4444-adeb-45b1e130133d.png)
 
- * **Use/Don't use Sticker**. If use sticker, it does not use data from Node Input.
+ * **Use/Don't use Sticker**. Use or don't use sticker with LINE Notify..
 
+   * **Package ID**. LINE Package Id of sticker Id
 
-3. Setup other notify options
-4. Run workflow
-5. Check result.
+   * **Sticker ID**. LINE Sticker Id
 
-#### Input
-Using *msg* object.
+6. Run workflow
+
+7. Check result.
+
+### API Input
+When setup node values to **'Use external data'**, it uses `msg` object instead node input.
 
 | Property          | Mandatory                                   | Type        | Description |
 | ----------------- |:-------------------------------------------:|:-----------:| ----------- |
