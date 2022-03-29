@@ -2,7 +2,7 @@
 
 This configuration node is for sharing LINE Messaging API configuration values to LINE Messaging API Node group, while configure values once time. It had be integrated with each LINE Messaging API Nodes.
 
-#### Usage
+### Usage
 1. Created LINE Messaging API Channel in LINE Developer console. Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
 2. Obtain a Channel Access Token and Channel Secret from your created LINE Messaging API Channel.
 3. In Node-RED, add a LINE Messaging API Channel Node in workspace.
@@ -18,5 +18,5 @@ This configuration node is for sharing LINE Messaging API configuration values t
 
 ![shared configuration](https://user-images.githubusercontent.com/43282496/160284779-d614171d-3344-404f-9084-3f5715c85943.png)
 
-#### More details
-Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
+### More details
+* Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
