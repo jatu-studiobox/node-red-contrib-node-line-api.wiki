@@ -4,7 +4,12 @@ This configuration node is for sharing LINE Messaging API configuration values t
 
 ### Usage
 1. Created LINE Messaging API Channel in LINE Developer console. Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
-2. Obtain a Channel Access Token and Channel Secret from your created LINE Messaging API Channel.
+2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel.
+
+  * In your LINE Messaging API channel, you can found *Channel Access Token" at *Messaging API* tab, then title *'Channel access token'*.
+
+  * In your LINE Messaging API channel, you can found *Channel Access Token" at *Messaging API* tab, then title *'Channel access token'*.
+
 3. In Node-RED, add a LINE Messaging API Channel Node in workspace.
 4. In each LINE Messaging API Channel Node, there is an integrated LINE Messaging API Configuration Node.
 
