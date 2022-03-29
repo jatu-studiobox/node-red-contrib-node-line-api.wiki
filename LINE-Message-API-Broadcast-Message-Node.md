@@ -32,13 +32,13 @@ NODE-RED node for broadcast message to LINE Messaging API channel. You can use L
 ### API Input
 When setup node values to *use message data from wired node*, it uses *msg* object instead node input.
 
-| Property          | Mandatory                                                 | Type           | Description |
-| ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
-| messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | int            | *0* : for normal text message for broadcast message.<br />*1* : for custom message format for broadcast message. |
-| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* : for normal text message<br/>Type *JSON* : for custom message format<br/>Payload broadcast message is validated at runtime. |
+| Property          | Mandatory                                                 | Type             | Description |
+| ----------------- |:---------------------------------------------------------:|:----------------:| ----------- |
+| messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | `int`            | `0` : for normal text message for broadcast message.<br />`1` : for custom message format for broadcast message. |
+| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string`<br/>or<br/>`JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload broadcast message is validated at runtime. |
 
 ### API Output
-Result from broatcast message by using *msg* object. 
+Result from broatcast message by using `msg` object. 
 
 | Property          | Type        | Description |
 | ----------------- |:-----------:| ----------- |
