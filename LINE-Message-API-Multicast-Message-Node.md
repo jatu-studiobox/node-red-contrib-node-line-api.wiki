@@ -20,23 +20,18 @@ NODE-RED node for multicast message to LINE Messaging API channel. You can use L
 
 7. Setup Node values
 
- * **Use/Don't use destination ID list from wired node**. If use destination ID list from wired node, it does not use destinatin ID list from Node Input.
+ * **Use/Don't use ID list from wired node**. If use ID list from wired node, it does not use destinatin ID list from Node Input.
 
- * **Desitnation IDs**.
+ * **Desitnation IDs**. Specified destination ID list for multicast message.
 
 ![multicast-destination](https://user-images.githubusercontent.com/43282496/160611034-757e46c3-52a5-44c0-b967-f9eb4e6c6a03.png)
 
-
-
  * **Use/Don't use message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
+ * **Message Type**, Normal Text (`string`) or Custom Message Format (`JSON`)
+ * **Message**, message for broadcast.
+ * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
-
-
-
-
-* Use/Don't use message data from wired node.
-
-* Use/Don't use destination ID list from wired node.
+![multicast-message-notification](https://user-images.githubusercontent.com/43282496/160611340-c4910436-7f76-4033-9ddb-92dea5436228.png)
 
 8. Setup other notify options
 
