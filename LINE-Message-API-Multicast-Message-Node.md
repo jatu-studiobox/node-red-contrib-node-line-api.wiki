@@ -16,7 +16,23 @@ NODE-RED node for multicast message to LINE Messaging API channel. You can use L
 
 6. Configure LINE Messaging API Channel Access Token and Channel Secret in Multicast Message Node. See using [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
 
-7. Setup Node mode
+![multicast-config](https://user-images.githubusercontent.com/43282496/160610485-21e8a7e2-4d21-4853-a428-d5c4f473d25e.png)
+
+7. Setup Node values
+
+ * **Use/Don't use destination ID list from wired node**. If use destination ID list from wired node, it does not use destinatin ID list from Node Input.
+
+ * **Desitnation IDs**.
+
+![multicast-destination](https://user-images.githubusercontent.com/43282496/160611034-757e46c3-52a5-44c0-b967-f9eb4e6c6a03.png)
+
+
+
+ * **Use/Don't use message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
+
+
+
+
 
 * Use/Don't use message data from wired node.
 
