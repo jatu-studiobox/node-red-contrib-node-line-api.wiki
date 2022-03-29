@@ -1,3 +1,5 @@
+### Solution
+
 1. By Default, after you created LINE Messaging API Channel, there is *your LINE account's user ID* to use this to send yourself test messages with the Messaging API. 
 
   * Doing so requires you to add your channel as a friend on LINE Application by scanning the QR code on the *Messaging API* tab.
