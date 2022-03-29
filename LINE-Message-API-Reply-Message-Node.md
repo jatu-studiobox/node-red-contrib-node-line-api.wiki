@@ -16,8 +16,11 @@ NODE-RED node for reply message to LINE Messaging API channel.
 
 ![reply-config](https://user-images.githubusercontent.com/43282496/160636198-2f777b33-fdd9-44cb-89ea-638cefa14228.png)
 
+6. Setup Node values
 
+![reply-token](https://user-images.githubusercontent.com/43282496/160636588-acd61da2-9a3b-4944-bdb7-ae77ee1d94bb.png)
 
+ * **Use/Don't Use Reply Token from wired node**. If use reply Token from wired node, it does not use Reply Token from Node Input.
 
 
 4. Find replyToken value for reply message. Go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) for finding by using 2nd Solution.
