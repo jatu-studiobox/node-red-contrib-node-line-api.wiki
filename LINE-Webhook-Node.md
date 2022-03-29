@@ -29,7 +29,7 @@ LINE Webhook Node, the endpoint for LINE Messaging API channel. It hooks Message
 
 ![line-webhook-settings](https://user-images.githubusercontent.com/43282496/160599272-a3e9ab95-1f1a-4150-bafb-30f71ad57ef2.png)
 
-9. Send message from added Messaging API Channel (LINE BOT).
+9. Test send message from already added Messaging API Channel in LINE application.
 10. Check result.
 
 ### API Output
@@ -39,13 +39,8 @@ Using *msg* object.
 | ----------------- |:-----------:| ----------- |
 | payload           | JSON object | Webhook events and an array of webhook event objects. |
 
-#### More details
-This LINE Webhook Node use Channel Secret for accessing security.
-
-Obtain LINE Messaging API Channel Secret at your LINE Messaging API Channel.
-
-See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhooks">LINE Messaging API (Webhooks) Document</a>.
-
-See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhook-event-objects">Webhook Event Objects</a>.
-
-Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
+### More details
+* This LINE Webhook Node use Channel Secret for accessing security.
+* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhooks">LINE Messaging API (Webhooks) Document</a>.
+* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhook-event-objects">Webhook Event Objects</a>.
+* Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
