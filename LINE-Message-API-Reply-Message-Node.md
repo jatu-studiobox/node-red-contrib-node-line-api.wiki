@@ -2,12 +2,17 @@
 
 NODE-RED node for reply message to LINE Messaging API channel.
 
-#### Usage
+### Usage
 
-1. Create LINE Messaging API Channel in LINE Developer console.
-2. Obtain a Channel Access Token and Channel Secret from your created LINE Messaging API Channel.
+1. Create LINE Messaging API Channel in LINE Developer console. Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
+
+2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, *LINE Message API Reply Message Node* use only *Channel Access Token*, but [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node) requires both *Channel Access Token* and *Channel Secret* for configuration).
+
 3. Add Messaging API Channel to LINE application.
+
 4. Initiate webhook node at Node-RED flow.
+
+
 5. Configure LINE Messaging API Channel Access Token and Channel Secret in Webhook Node.
 6. Run workflow.
 7. Bind webhook URL at LINE Messaging API Channel in LINE Developer console by using URL LINE Webhook node URL (full URL).
