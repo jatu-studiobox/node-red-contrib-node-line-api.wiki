@@ -32,15 +32,7 @@ LINE Webhook Node, the endpoint for LINE Messaging API channel. It hooks Message
 9. Send message from added Messaging API Channel (LINE BOT).
 10. Check result.
 
-
-#### LINE Webhook Settings
-The webhook URL is configured at LINE Messaging API channel in the <a target="_blank" href="https://developers.line.biz/console/">LINE Developers Console</a>.
-
-In your Messaging API channel, to go 'Messaging API' tab, then 'Webhook settings' section.
-
-*Webhook URL must use https protocol*. e.g. Webhook URL "https://Server/TestWebhook"
-
-#### Output
+### API Output
 Using *msg* object.
 
 | Property          | Type        | Description |
