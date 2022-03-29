@@ -1,3 +1,5 @@
+![notify-node](https://user-images.githubusercontent.com/43282496/160648474-3f77214a-cf24-45ec-b1ed-81ec68887ac0.png)
+
 NODE-RED node for sending message notification to LINE Notify. You can use LINE notify API through this Node, include uploading image file.
 
 ### Usage
