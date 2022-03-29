@@ -40,10 +40,10 @@ When setup node values to **'Use message data from wired node'**, it uses `msg` 
 ### API Output
 Result from broatcast message by using `msg` object. 
 
-| Property          | Type        | Description |
-| ----------------- |:-----------:| ----------- |
-| status            | number      | Result status code |
-| payload           | string      | Result status message |
+| Property          | Type          | Description |
+| ----------------- |:-------------:| ----------- |
+| status            | `number`      | Result status code |
+| payload           | `string`      | Result status message |
 
 * Output success case
 > status = 0
