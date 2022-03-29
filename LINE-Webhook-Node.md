@@ -12,9 +12,11 @@ LINE Webhook Node, the endpoint for LINE Messaging API channel. It hooks Message
 
 ![webhook-config](https://user-images.githubusercontent.com/43282496/160595329-b1178d4f-7b4f-415e-9f6f-74955c0073fe.png)
 
-6. Configure Webhook URL.
+6. Setup Node values
 
 ![webhook-url](https://user-images.githubusercontent.com/43282496/160596342-28028080-7396-4bcc-8be2-c9af74caa513.png)
+
+  * **Webhook URL**. The URL of an *endpoint* on your server that can process webhook events sent by the LINE Platform. e.g. `/TestWebhook`
 
 7. Run workflow.
 8. Bind webhook URL at LINE Messaging API Channel in LINE Developer console by using URL LINE Webhook node URL (full URL).
