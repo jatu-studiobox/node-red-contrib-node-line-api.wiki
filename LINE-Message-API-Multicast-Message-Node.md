@@ -39,13 +39,13 @@ NODE-RED node for multicast message to LINE Messaging API channel. You can use L
 
 ### API Input
 
-When setup node values to *Use ID list from wired node*, it uses *msg* object instead node input.
+When setup node values to **'Use ID list from wired node'**, it uses `msg` object instead node input.
 
 | Property          | Mandatory                                                 | Type           | Description |
 | ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
 | destinations      | No (*Yes, if select 'Use ID list from wired node'*)       | `String[]`    | Specified destination ID list for multicast message to  |
 
-When setup node values to *Use message data from wired node*, it uses *msg* object instead node input.
+When setup node values to **'Use message data from wired node'**, it uses *msg* object instead node input.
 
 | Property          | Mandatory                                                 | Type               | Description |
 | ----------------- |:---------------------------------------------------------:|:------------------:| ----------- |
@@ -53,7 +53,7 @@ When setup node values to *Use message data from wired node*, it uses *msg* obje
 | payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string`<br/>or<br/>`JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload multicast message is validated at runtime. |
 
 ### API Output
-Result from multicast message by using *msg* object. 
+Result from multicast message by using `msg` object. 
 
 | Property          | Type          | Description |
 | ----------------- |:-------------:| ----------- |
