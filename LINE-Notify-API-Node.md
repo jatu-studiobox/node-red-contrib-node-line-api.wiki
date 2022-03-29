@@ -62,9 +62,9 @@ When setup node values to **'Use external data'**, it uses `msg` object instead 
 | imageThumbnailUrl | No (*Yes, if useImageUrl is `true`*)          | `string`      | Image URL. Maximum size of 240×240px JPEG.    |
 | useImageFile      | No (*If not send, automated set to `false`*)  | `boolean`     | `true` : Upload a image file to the LINE server. Additional `imageFile` must be specified.<br />`false` : Not upload a image file to the LINE server.|
 | imageFile         | No (*Yes, if useImageFile is `true`*)         | `string`      | Should be an absolute path to upload image file, e.g. `C:\folder\image.jpg` (Support `.png` and `.jpg`)<br />If you specified all `imageFullsizeUrl`, `imageThumbnailUrl` and `imageFile`. The `imageFile` takes precedence. See more detail at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a> |
-| useSticker        | No (If not send, automated set to 'false')  | boolean     | *true* : Use sticker with LINE Notify. Additional *stickerPackageId* and *stickerId* must be specified.<br />*false* : Not use sticker with LINE Notify.|
-| stickerId         | No (*Yes, if useSticker is true*)   | number      | LINE Sticker Id. See more details at [LINE List of available stickers](https://developers.line.biz/en/docs/messaging-api/sticker-list/) |
-| stickerPackageId  | No (*Yes, if useSticker is true*)   | number      | LINE Package Id of sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
+| useSticker        | No (*If not send, automated set to `false`*)  | `boolean`     | `true` : Use sticker with LINE Notify. Additional `stickerPackageId` and `stickerId` must be specified.<br />`false` : Not use sticker with LINE Notify. |
+| stickerId         | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
+| stickerPackageId  | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Package Id of sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
 
 #### Output
 Using *msg* object.
