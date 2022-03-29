@@ -11,8 +11,14 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
 ![notify-config](https://user-images.githubusercontent.com/43282496/160649778-f4cf4f9b-13f9-463f-b012-dc85008a5987.png)
 
+4. Setup Node values
 
-Then, setup Access Token at LINE Notify API Node.
+![notify-useexternal](https://user-images.githubusercontent.com/43282496/160651299-237fd712-c92d-411f-b008-d29e8cbfc99e.png)
+
+ * **Use/Don't use external data**. If use external data, it does not use data from Node Input.
+
+
+
 2. Setup Node mode
 * Node-self data - Input notify data by Node UI
 * External Node data - Receive data from outside Node. See "Node API" below.
