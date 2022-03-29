@@ -31,7 +31,9 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
  * **Image URL**. Use image URL with LINE Notify.
 
- * **Upload**. Use upload image with LINE Notify.
+ * **Upload Image**. Use upload image with LINE Notify.
+
+
 
 3. Setup other notify options
 4. Run workflow
