@@ -20,7 +20,7 @@ NODE-RED node for reply message to LINE Messaging API channel.
 
 ![reply-token](https://user-images.githubusercontent.com/43282496/160636588-acd61da2-9a3b-4944-bdb7-ae77ee1d94bb.png)
 
- * **Use/Don't Use Reply Token from wired node**. If use reply Token from wired node, it does not use Reply Token from Node Input.
+ * **Use/Don't Use Reply Token from wired node**. If use reply Token from wired node, it does not use Reply Token from Node Input. You can find `replyToken` for push message by go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) at solution NO 2. *Caution* - The replyToken come with the request will only valid for about 30 seconds.
 
 
 4. Find replyToken value for reply message. Go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) for finding by using 2nd Solution.
