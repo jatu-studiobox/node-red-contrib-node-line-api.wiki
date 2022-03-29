@@ -20,7 +20,7 @@ NODE-RED node for pushing message to LINE Messaging API channel. You can use LIN
 
 7. Setup Node values
 
-![push-destination](https://user-images.githubusercontent.com/43282496/160619583-b5715506-a358-4b11-9c9b-4e307ca591e9.png)
+![push-destination](https://user-images.githubusercontent.com/43282496/160624831-75adf22a-0ddc-4e14-9dd3-59d0cb6e54c5.png)
 
  * **Use/Don't use ID data from wired node**. If use ID from wired node, it does not use ID from Node Input.
 
