@@ -5,6 +5,12 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 ### Usage
 1. Create and obtain an Access Token at <a href="https://notify-bot.line.me/" target="_blank">LINE Notify</a> official website.
 
+2. Add LINE Notify Node in Node-RED workspace.
+
+3. Setup Access Token at LINE Notify API Node.
+
+![notify-config](https://user-images.githubusercontent.com/43282496/160649778-f4cf4f9b-13f9-463f-b012-dc85008a5987.png)
+
 
 Then, setup Access Token at LINE Notify API Node.
 2. Setup Node mode
