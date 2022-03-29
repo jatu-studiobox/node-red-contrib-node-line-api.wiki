@@ -14,16 +14,18 @@ Using `msg` object.
 
 | Property   | Type       | Description |
 | ---------- |:----------:| ----------- |
-| payload    | `JSON`     | Using output Message Events object from [LINE Webhook Node]() |
+| payload    | `JSON`     | Using output Message Events object from [LINE Webhook Node](./LINE-Webhook-Node) |
 
-#### API Output
-Using *msg* object.
+### API Output
+Result from ReplyToken Provider Node by using `msg` object. 
 
-| Property    | Type    | Description |
-| ----------- |:-------:| ----------- |
-| payload     | JSON    | A Message Event object |
-| replyToken  | string  | replyToken for using reply message |
+| Property    | Type      | Description |
+| ----------- |:---------:| ----------- |
+| payload     | `JSON`    | Each Message Event object |
+| replyToken  | `string`  | replyToken for using reply message |
 
-#### More details
+### Examples
+After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-bot-replyToken-provider-examples'. It will be used in conjunction with [LINE Webhook Node](./LINE-Webhook-Node) and LINE Reply Message Node as well.
 
-See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
+### More details
+* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
