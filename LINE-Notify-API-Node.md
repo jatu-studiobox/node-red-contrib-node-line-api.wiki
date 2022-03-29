@@ -37,7 +37,7 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
    * **Thumbnail URL**. Image URL of thumbnail image. Maximum size of 240×240px JPEG
 
- * **Upload Image**. Use upload a image file to the LINE server. Should be an absolute path to upload image file, e.g. `C:\folder\image.jpg` (Support .png and .jpg)
+ * **Upload Image**. Use upload a image file to the LINE server. Should be an absolute path to upload image file, e.g. `C:\folder\image.jpg` <br/>**Support .png and .jpg**
 
 ![notify-sticker](https://user-images.githubusercontent.com/43282496/160658565-02fd50f9-a1a4-4444-adeb-45b1e130133d.png)
 
