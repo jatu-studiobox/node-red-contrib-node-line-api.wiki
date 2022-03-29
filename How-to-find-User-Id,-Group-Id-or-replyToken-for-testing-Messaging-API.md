@@ -43,7 +43,9 @@
 }
 ```
 
-Now you can got `userId` value from response LINE Messaging Events. Moreover, if you test send message from LINE Group, you can got `groupId` too.
+Now you can got `userId` value from response LINE Messaging Events. Also, if you test send message from LINE Group, you can got `groupId`.
+
+Moreover, you can got `replyToken` value from response LINE Messaging Events too (for test reply message).
 
 ### More details
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhook-event-objects">Webhook Event Objects</a>.
