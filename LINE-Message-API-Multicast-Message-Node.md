@@ -45,7 +45,7 @@ When setup node values to **'Use ID list from wired node'**, it uses `msg` objec
 | ----------------- |:---------------------------------------------------------:|:--------------:| ----------- |
 | destinations      | No (*Yes, if select 'Use ID list from wired node'*)       | `String[]`    | Specified destination ID list for multicast message to  |
 
-When setup node values to **'Use message data from wired node'**, it uses *msg* object instead node input.
+When setup node values to **'Use message data from wired node'**, it uses `msg` object instead node input.
 
 | Property          | Mandatory                                                 | Type               | Description |
 | ----------------- |:---------------------------------------------------------:|:------------------:| ----------- |
