@@ -66,15 +66,17 @@ When setup node values to **'Use external data'**, it uses `msg` object instead 
 | stickerId         | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
 | stickerPackageId  | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Package Id of sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
 
-#### Output
-Using *msg* object.
+### API Output
+Using `msg` object. 
 
-| Property          | Type        | Description |
-| ----------------- |:-----------:| ----------- |
-| status            | number      | Result status code |
-| payload           | string      | Result status message |
+| Property          | Type          | Description           |
+| ----------------- |:-------------:| --------------------- |
+| status            | `number`      | Result status code    |
+| payload           | `string`      | Result status message |
 
-#### More details
-See more details at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a>.
+### Examples
+After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-notify-examples'.
 
-See more details about Sticker ID and Package ID at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a>.
+### More details
+* See more details at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a>.
+* See more details about Sticker ID and Package ID at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a>.
