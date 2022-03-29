@@ -22,11 +22,14 @@ NODE-RED node for reply message to LINE Messaging API channel.
 
  * **Use/Don't Use Reply Token from wired node**. If use reply Token from wired node, it does not use Reply Token from Node Input.<br/><br/>You can find `replyToken` for push message by go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) at solution NO 2.<br/><br/>*Remark : The replyToken come with the request will only valid for about 30 seconds*. [See reference](https://www.line-community.me/en/question/5ef6f155851f74ab9c188d41/reply-token)
 
+![push-message-notifacation](https://user-images.githubusercontent.com/43282496/160619919-4330f222-0f03-4430-a317-18acc4d4aa7b.png)
 
-4. Initiate webhook node at Node-RED flow.
+ * **Use/Don't use Message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
+ * **Message Type**, Normal Text (`string`) or Custom Message Format (`JSON`)
+ * **Message**, message for push.
+ * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
 
-5. Configure LINE Messaging API Channel Access Token and Channel Secret in Webhook Node.
 6. Run workflow.
 7. Bind webhook URL at LINE Messaging API Channel in LINE Developer console by using URL LINE Webhook node URL (full URL).
 8. Send message from added Messaging API Channel (LINE BOT) at LINE App.
