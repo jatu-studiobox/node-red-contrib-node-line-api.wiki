@@ -8,13 +8,14 @@ NODE-RED node for multicast message to LINE Messaging API channel. You can use L
 2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, LINE Message API Broadcast Message use only *Channel Access Token*, but [Configuation Node](./LINE-Messaging-API-Configuration-Node) require both *Channel Access Token* and *Channel Secret* for configuration).
 3. Add Messaging API Channel to LINE application.
 4. Find destination ID list for multicast message to. By Default, after you created LINE Messaging API Channel, there is *your LINE account's user ID* to use this to send yourself test messages with the Messaging API. 
-..* Doing so requires you to add your channel as a friend on LINE by scanning the QR code on the *Messaging API* tab.
+
+  * Doing so requires you to add your channel as a friend on LINE by scanning the QR code on the *Messaging API* tab.
 
 ![messaging-api-tab](https://user-images.githubusercontent.com/43282496/160575411-c9a9868c-1e16-4887-b7ba-2f9f80672133.png)
 
 ![qrcode](https://user-images.githubusercontent.com/43282496/160576077-d79a599d-c24c-4d17-90f4-9e6967ac5d22.png)
 
-..* Found your LINE account's user ID at *Basic Settings* tab
+  * Found your LINE account's user ID at *Basic Settings* tab
 
 ![basic-settings-tab](https://user-images.githubusercontent.com/43282496/160574262-17a95980-056d-4d0e-a511-fc93369e8979.png)
 
