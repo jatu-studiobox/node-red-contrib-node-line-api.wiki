@@ -20,13 +20,13 @@ NODE-RED node for reply message to LINE Messaging API channel.
 
 ![reply-token](https://user-images.githubusercontent.com/43282496/160636588-acd61da2-9a3b-4944-bdb7-ae77ee1d94bb.png)
 
- * **Use/Don't Use Reply Token from wired node**. If use reply Token from wired node, it does not use Reply Token from Node Input.<br/>You can find `replyToken` for push message by go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) at solution NO 2.<br/>*Remark : The replyToken come with the request will only valid for about 30 seconds*. [See reference](https://www.line-community.me/en/question/5ef6f155851f74ab9c188d41/reply-token)
+ * **Use/Don't Use Reply Token from wired node**. If use reply Token from wired node, it does not use Reply Token from Node Input.<br/>You can find `replyToken` for reply message by go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) at solution NO 2.<br/>*Remark : The replyToken come with the request will only valid for about 30 seconds*. [See reference](https://www.line-community.me/en/question/5ef6f155851f74ab9c188d41/reply-token)
 
 ![reply-message-notifacation](https://user-images.githubusercontent.com/43282496/160640059-ee968229-e3fa-4651-8fc0-a584fafa4ffd.png)
 
  * **Use/Don't use Message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
  * **Message Type**, Normal Text (`string`) or Custom Message Format (`JSON`)
- * **Message**, message for push.
+ * **Message**, message for reply.
  * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
 
