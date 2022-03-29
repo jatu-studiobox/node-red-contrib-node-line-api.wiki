@@ -5,18 +5,28 @@ NODE-RED node for multicast message to LINE Messaging API channel. You can use L
 ### Usage
 
 1. Create LINE Messaging API Channel in LINE Developer console. Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
-2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, LINE Message API Broadcast Message use only *Channel Access Token*, but [Configuation Node](./LINE-Messaging-API-Configuration-Node) require both *Channel Access Token* and *Channel Secret* for configuration).
+
+2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, *LINE Message API Multicast Message Node* use only *Channel Access Token*, but [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node) requires both *Channel Access Token* and *Channel Secret* for configuration).
 
 3. Add Messaging API Channel to LINE application.
 
-4. Find destination ID list for multicast message to. Go to [How to find User Id or Group Id for testing Messaging API](./How-to-find-User-Id-or-Group-Id-for-testing-Messaging-API) for easy finding.
-5. Configure LINE Messaging API Channel Access Token and Channel Secret in Multicast Message Node. See using [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
-6. Setup Node mode
+4. Find User IDs or Group IDs for multicast message. Go to [How to find User Id or Group Id for testing Messaging API](./How-to-find-User-Id-or-Group-Id-for-testing-Messaging-API) for easy finding.
+
+5. Add LINE Message API Multicast Message Node in Node-RED workspace.
+
+6. Configure LINE Messaging API Channel Access Token and Channel Secret in Multicast Message Node. See using [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
+
+7. Setup Node mode
+
 * Use/Don't use message data from wired node.
+
 * Use/Don't use destination ID list from wired node.
-7. Setup other notify options
-8. Run workflow
-9. Check result.
+
+8. Setup other notify options
+
+9. Run workflow
+
+10. Check result.
 
 #### Input
 Using *msg* object.
