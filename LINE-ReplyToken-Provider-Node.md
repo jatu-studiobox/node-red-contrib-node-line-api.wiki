@@ -32,3 +32,4 @@ After install package, see usage examples at Node-RED Import menu at 'node-red-c
 
 ### More details
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
+* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhook-event-objects">Webhook Event Objects</a>.
