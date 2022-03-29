@@ -29,45 +29,47 @@ NODE-RED node for reply message to LINE Messaging API channel.
  * **Message**, message for reply.
  * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
+7. Run workflow
 
-6. Run workflow.
-7. Bind webhook URL at LINE Messaging API Channel in LINE Developer console by using URL LINE Webhook node URL (full URL).
-8. Send message from added Messaging API Channel (LINE BOT) at LINE App.
-9. Found Reply Token from request at message events object.
-10. Configure LINE Messaging API Channel Access Token and Channel Secret in Reply Message Node.
-11. Setup Node mode
-* Use/Don't use messeage data from wired node.
-* Use/Don't use Reply Token from wired node.
-12. Setup other notify options
-13. Run workflow
-14. Check result.
+8. Check result.
 
-#### Input
-Using *msg* object.
+### API Input
+When setup node values to **'Use Reply Token from wired node'**, it uses `msg` object instead node input.
 
-| Property       | Mandatory                                                 | Type           | Description |
-| -------------- |:---------------------------------------------------------:|:--------------:| ----------- |
-| replyToken     | No (*Yes, if select 'Use Reply Token from wired node'*)   | string         | Specified Reply Token value for reply message to. |
-| messageType    | No (*Yes, if select 'Use Message data from wired node'*)  | int            | *0* : for normal text message for push message.<br />*1* : for custom message format for push message. |
-| payload        | No (*Yes, if select 'Use Message data from wired node'*)  | string or JSON | Type *string* for normal text message<br/>Type *JSON* for custom message format<br/>Node push message check payload type at runtime |
+| Property       | Mandatory                                                 | Type             | Description |
+| -------------- |:---------------------------------------------------------:|:----------------:| ----------- |
+| replyToken     | No (*Yes, if select 'Use Reply Token from wired node'*)   | `string`         | Specified Reply Token value for reply message to. |
 
-#### Output
-Using *msg* object.
+When setup node values to **'Use message data from wired node'**, it uses `msg` object instead node input.
 
-Output success - status = 0, payload = Push message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+| Property          | Mandatory                                                 | Type                       | Description |
+| ----------------- |:---------------------------------------------------------:|:--------------------------:| ----------- |
+| messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | `int`                      | `0` : for normal text message for reply message.<br />`1` : for custom message format for reply message. |
+| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string`<br/>or<br/>`JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload reply message is validated at runtime. |
 
-Output Fail - status = *&lt;Error Number&gt;*, payload = *&lt;Error message&gt;*
+### API Output
+Result from reply message by using `msg` object. 
 
-| Property          | Type        | Description |
-| ----------------- |:-----------:| ----------- |
-| status            | number      | Result status code |
-| payload           | string      | Result status message |
+| Property          | Type          | Description |
+| ----------------- |:-------------:| ----------- |
+| status            | `number`      | Result status code |
+| payload           | `string`      | Result status message |
 
-#### More details
-Obtain LINE Messaging API Channel Access Token at your LINE Messaging API Channel.
+* Output success case
+> status = 0
+> payload = Reply message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
 
-See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
+*Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE Messaging API response.*
 
-Custom message format can see more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
+* Output Fail case
+> status = *&lt;Error Number&gt;*
+> payload = *&lt;Error message&gt;*
 
-Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
+### Examples
+After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-reply-message-examples'. There are using 'function' node for managing events message from LINE Webhook Node too.
+
+### More details
+* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
+* See more details about **Custom message format** at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
+* See more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/emoji-list/">List of available LINE emojis</a>.
+* Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
