@@ -1,3 +1,6 @@
+**Version 0.8.5**
+* Add Quick Reply operation nodes for Quick Reply feature.
+
 **Version 0.8.3**
 * Add links official LINE Notify and LINE Messaging API to README.
 
