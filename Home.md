@@ -26,7 +26,7 @@ Create LINE Notify at <a href="https://notify-bot.line.me/" target="_blank">LINE
 
 Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
 
-## Using quick replies
+### Using quick replies
 Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/using-quick-reply/" target="_blank">Using quick replies</a> to create quick reply with LINE Messaging API.
 
 ### Change Logs
