@@ -15,6 +15,8 @@
 * [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
 * [LINE Webhook Node](./LINE-Webhook-Node)
 * [LINE ReplyToken Provider Node](./LINE-ReplyToken-Provider-Node)
+* [LINE RMessaging API Quick Reply Item Node](./LINE-Message-API-Quick-Reply-Item-Node)
+* [LINE RMessaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node)
 
 ### Create LINE Notify
 
@@ -23,6 +25,9 @@ Create LINE Notify at <a href="https://notify-bot.line.me/" target="_blank">LINE
 ### How do you to start LINE Messaging API?
 
 Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
+
+## Using quick replies
+Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/using-quick-reply/" target="_blank">Using quick replies</a> to create quick reply with LINE Messaging API.
 
 ### Change Logs
 [See change logs detail](./Change-Logs)
