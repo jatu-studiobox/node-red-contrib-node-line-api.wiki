@@ -2,7 +2,7 @@
 
 LINE Quick Reply Item Node. No need to code. Easy to create Quick Reply item for quick reply by user taps a button or an image in a message.
 
-This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node).
+This node uses together with [LINE Messaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node).
 
 ![example-screen](https://user-images.githubusercontent.com/43282496/163993077-d4143fa5-b27a-48a6-b279-7ba6d50f2ee5.png)
 
