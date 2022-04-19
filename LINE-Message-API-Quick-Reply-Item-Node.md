@@ -64,14 +64,8 @@ The available schemes are `Min ≤ Initial ≤ Max`
 
 Date format is `dd/mm/yyyy`. Time format is `hh:mm`. Use 24h time.
 
-
-
-8. Run workflow
-
-9. Check result.
-
 ### API Input
-When setup node values to **'Use ID data from wired node'**, it uses `msg` object instead node input.
+Uses `msg` object.
 
 | Property          | Mandatory                                                 | Type             | Description |
 | ----------------- |:---------------------------------------------------------:|:----------------:| ----------- |
