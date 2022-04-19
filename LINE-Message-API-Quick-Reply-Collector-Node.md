@@ -8,7 +8,7 @@ This node uses together with [LINE Messaging API Quick Reply Item Node](./LINE-M
 
 ### Usage
 
-`1.` Add this node work with LINE Messaging API flow. Connected `input` by using [LINE Messaging API Quick Reply Item Nodes](./LINE-Message-API-Quick-Reply-Item-Node).
+`1.` Add this node work with LINE Messaging API flow. Connected node's `input` by using [LINE Messaging API Quick Reply Item Nodes](./LINE-Message-API-Quick-Reply-Item-Node).
 
 ![add-quick-reply-collector](https://user-images.githubusercontent.com/43282496/164004546-905e5d38-2eea-4952-97bc-c0013c418349.png)
 
