@@ -2,13 +2,11 @@
 
 LINE Quick Reply Item Node. No need to code. Easy to create Quick Reply item for quick reply by user taps a button or an image in a message.
 
-This node uses with LINE Quick Reply Collector Node [LINE RMessaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node).
+This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node).
 
 ### Usage
 
-1. Create LINE Messaging API Channel in LINE Developer console. Use this official document <a href="https://developers.line.biz/en/docs/messaging-api/getting-started/" target="_blank">Getting started with the Messaging API</a> to create your own LINE Messaging API.
-
-2. Obtain a *Channel Access Token* and *Channel Secret* from your created LINE Messaging API Channel (Actually, *LINE Message API Push Message Node* use only *Channel Access Token*, but [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node) requires both *Channel Access Token* and *Channel Secret* for configuration).
+1. Add this node work with LINE Messaging API flow. 
 
 3. Add Messaging API Channel to LINE application.
 
