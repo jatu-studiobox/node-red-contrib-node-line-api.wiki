@@ -1,6 +1,8 @@
-![push-node](https://user-images.githubusercontent.com/43282496/160615302-f43477b7-101d-46b3-91b3-dea29c565b1f.png)
+![quick-reply-item-node](https://user-images.githubusercontent.com/43282496/163945146-12998c22-3208-4998-bdb6-27554d6e1b2e.png)
 
-NODE-RED node for pushing message to LINE Messaging API channel. You can use LINE Messaging API, push message, through this Node.
+LINE Quick Reply Item Node. No need to code. Easy to create Quick Reply item for quick reply by user taps a button or an image in a message.
+
+This node uses with LINE Quick Reply Collector Node `node-line-bot-quick-reply-collector`.
 
 ### Usage
 
