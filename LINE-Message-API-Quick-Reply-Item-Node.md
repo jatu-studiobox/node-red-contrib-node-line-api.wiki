@@ -4,6 +4,8 @@ LINE Quick Reply Item Node. No need to code. Easy to create Quick Reply item for
 
 This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node).
 
+![example-screen](https://user-images.githubusercontent.com/43282496/163993077-d4143fa5-b27a-48a6-b279-7ba6d50f2ee5.png)
+
 ### Usage
 
 `1.` Add this node work with LINE Messaging API flow. 
