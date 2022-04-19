@@ -10,13 +10,7 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 ![add-quick-reply](https://user-images.githubusercontent.com/43282496/163980184-d83e0de7-5576-4e2d-a4c6-a62ca1e4bafb.png)
 
-3. Add Messaging API Channel to LINE application.
-
-4. Find User IDs or Group IDs for push message. Go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) for easy finding.
-
-5. Add LINE Message API Push Message Node in Node-RED workspace.
-
-6. Configure LINE Messaging API Channel Access Token and Channel Secret in Push Message Node. See using [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
+2. Configure this node.
 
 ![push-config](https://user-images.githubusercontent.com/43282496/160619414-272c9aa1-c3b6-4143-bf57-c0456157eb06.png)
 
