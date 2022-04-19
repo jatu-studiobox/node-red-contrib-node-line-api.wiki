@@ -67,41 +67,33 @@ Date format is `dd/mm/yyyy`. Time format is `hh:mm`. Use 24h time.
 ### API Input
 Uses `msg` object.
 
-| Property          | Mandatory                                                 | Type             | Description |
-| ----------------- |:---------------------------------------------------------:|:----------------:| ----------- |
-| destinationId     | No (*Yes, if select 'Use ID data from wired node'*)       | `string`         | Specified destination ID for push message to |
-
-When setup node values to **'Use message data from wired node'**, it uses `msg` object instead node input.
-
-| Property          | Mandatory                                                 | Type                       | Description |
-| ----------------- |:---------------------------------------------------------:|:--------------------------:| ----------- |
-| messageType       | No (*Yes, if select 'Use Message data from wired node'*)  | `int`                      | `0` : for normal text message for push message.<br />`1` : for custom message format for push message. |
-| payload           | No (*Yes, if select 'Use Message data from wired node'*)  | `string`<br/>or<br/>`JSON` | `string` : for normal text message<br/>`JSON` : for custom message format<br/>Payload push message is validated at runtime. |
+| Property           | Mandatory  | Type             | Description |
+| ------------------ |:----------:|:----------------:| ----------- |
+| useQuickReplyItem  | No         | `boolean`        | Use/Not use QuickReply Item. <br/>*Remark*: Send value from API takes precedence node setting. |
 
 ### API Output
-Result from push message by using `msg` object. 
+Result from Quick Reply Item node by using `msg` object. 
 
 | Property          | Type          | Description |
 | ----------------- |:-------------:| ----------- |
-| status            | `number`      | Result status code |
-| payload           | `string`      | Result status message |
+| quickReplyItem    | `object`      | Quick Reply Item object |
 
-* Output success case
-> status = 0
-> payload = Push message success: {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"}
+#### Example output
 
-*Remark : {"x-line-request-id":"xxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx"} is result from LINE Messaging API response.*
-
-* Output Fail case
-> status = *&lt;Error Number&gt;*
-> payload = *&lt;Error message&gt;*
+`{ 
+    "item": { 
+        "type": "action", 
+        "action": { 
+            "type": "camera", 
+            "label":"test" 
+        }
+    },
+    "useQuickReplyItem": true
+}`
 
 ### Examples
-After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-push-message-examples'.
+After install package, see usage examples at Node-RED Import menu at `node-red-contrib-node-line-api`, then `line-quick-reply-examples`.
 
 ### More details
 
-* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-push-message">LINE Messaging API (Push Message) Document</a>.
-* See more details about **Custom message format** at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/message-types/">LINE Message Types</a>.
-* See more details at <a target="_blank" href="https://developers.line.biz/en/docs/messaging-api/emoji-list/">List of available LINE emojis</a>.
-* Node has paste function data from clipboard, so allow paste permmision in browser to able to work paste function.
+* See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#action-objects">LINE Messaging API: Action Objects</a>.
