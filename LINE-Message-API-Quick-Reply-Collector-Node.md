@@ -4,3 +4,5 @@ LINE Quick Reply Collector Node. No need to code. Easy to collect result from Qu
 
 This node uses with multiple LINE Quick Reply Item Nodes node-line-bot-quick-reply-item.
 
+This node uses together with [LINE Messaging API Quick Reply Item Node](./LINE-Message-API-Quick-Reply-Item-Node).
+
