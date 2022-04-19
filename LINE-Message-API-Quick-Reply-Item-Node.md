@@ -25,6 +25,13 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
  * **Text**. Text sent when the action is performed. Max character limit: 300.
  
+`2.2` Configuration for `URI` Action 
+
+![config3](https://user-images.githubusercontent.com/43282496/163990501-97a5db7a-2eb9-4e53-b0fb-748bcedde25e.png)
+
+ * **URL**. URL opened when the action is performed. Max character limit: 1000.
+ * **URL Desktop**. URL opened on LINE for macOS and Windows when the action is performed. Max character limit: 1000.
+
 
 8. Run workflow
 
