@@ -60,7 +60,7 @@ The available schemes are `http`, `https` and `tel`.
  * **Min**. *(Optional)* Smallest date or time value that can be selected. Must be less than the `Max` value.
  * **Max**. *(Optional)* Largest date or time value that can be selected. Must be greater than the `Min` value.
 
-The available schemes are `Min &le; Initial &le; Max`
+The available schemes are `Min &#8804; Initial &#8804; Max`
 
 
 
