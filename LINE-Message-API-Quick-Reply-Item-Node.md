@@ -12,7 +12,7 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 2. Setup Node values
 
-![push-destination](https://user-images.githubusercontent.com/43282496/160624831-75adf22a-0ddc-4e14-9dd3-59d0cb6e54c5.png)
+![config1](https://user-images.githubusercontent.com/43282496/163984513-24659775-11fd-44ce-bc4a-36649135ea58.png)
 
  * **Use/Don't use ID data from wired node**. If use ID from wired node, it does not use ID from Node Input.
 
