@@ -23,13 +23,8 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 ![config2](https://user-images.githubusercontent.com/43282496/163987817-cf775650-1757-4a8d-86b3-edca31ff4d94.png)
 
-
-
-
- * 
- * **Message Type**, Normal Text (`string`) or Custom Message Format (`JSON`)
- * **Message**, message for push.
- * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
+      * **Text**. Text sent when the action is performed. Max character limit: 300.
+ 
 
 8. Run workflow
 
