@@ -23,7 +23,7 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 ![config2](https://user-images.githubusercontent.com/43282496/163987817-cf775650-1757-4a8d-86b3-edca31ff4d94.png)
 
-      * **Text**. Text sent when the action is performed. Max character limit: 300.
+ * **Text**. Text sent when the action is performed. Max character limit: 300.
  
 
 8. Run workflow
