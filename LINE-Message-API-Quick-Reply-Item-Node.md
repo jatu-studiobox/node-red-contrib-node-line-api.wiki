@@ -14,13 +14,13 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 ![config1](https://user-images.githubusercontent.com/43282496/163984513-24659775-11fd-44ce-bc4a-36649135ea58.png)
 
- * **Use/Don't use ID data from wired node**. If use ID from wired node, it does not use ID from Node Input.
-
- * **Desitnation ID**. Specified destination ID for push message.
+ * **Use/Don't use Quick Reply Item**. Use for need to use this Quick Reply Item, the other hand not use if don't need to use this Quick Reply Item. Default value is 'Use'.
+ * **Image URL**. *(Optional)* Icon for displaying on Quick Reply Item. Icon URL must use https, file type PNG and aspectRatio 1:1 (or rectangle).
+ * **Label**. Label on quick reply buttons. Max character limit: 20.
 
 ![push-message-notifacation](https://user-images.githubusercontent.com/43282496/160619919-4330f222-0f03-4430-a317-18acc4d4aa7b.png)
 
- * **Use/Don't use Message data from wired node**. If use message data from wired node, it does not use message type and message content from Node Input.
+ * 
  * **Message Type**, Normal Text (`string`) or Custom Message Format (`JSON`)
  * **Message**, message for push.
  * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
