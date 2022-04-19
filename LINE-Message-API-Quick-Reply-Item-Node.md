@@ -19,13 +19,13 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
  * **Image URL**. *(Optional)* Icon for displaying on Quick Reply buttons. Icon URL must use https, file type PNG and aspectRatio 1:1 (or rectangle).
  * **Label**. Label on quick reply buttons. Max character limit: 20.
 
-`2.1` Configuration for `Message` Action 
+`2.1` Additional configuration for `Message` Action 
 
 ![config2](https://user-images.githubusercontent.com/43282496/163987817-cf775650-1757-4a8d-86b3-edca31ff4d94.png)
 
  * **Text**. Text sent when the action is performed. Max character limit: 300.
  
-`2.2` Configuration for `URI` Action 
+`2.2` Additional configuration for `URI` Action 
 
 ![config3](https://user-images.githubusercontent.com/43282496/163990501-97a5db7a-2eb9-4e53-b0fb-748bcedde25e.png)
 
@@ -38,7 +38,13 @@ The available schemes are `http`, `https` and `tel`.
 <br/>Ex3. tel:0909990099 [9-10 digits]
 <br/><a href="https://developers.line.biz/en/docs/messaging-api/using-line-url-scheme/" target="_black">See Using LINE features with the LINE URL scheme</a>
 
-`2.3` Configuration for `Postback` Action 
+`2.3` Additional configuration for `Postback` Action 
+
+![config4](https://user-images.githubusercontent.com/43282496/163991893-33d273f1-3bea-4cac-a964-f4e9b2b98a3e.png)
+
+ * **Data**. String returned via webhook in the `postback.data` property of the <a href="https://developers.line.biz/en/reference/messaging-api/#postback-event" target="_blank">postback event</a>. Max character limit: 300.
+ * **Display Text**. Text displayed in the chat as a message sent by the user when the action is performed. Max character limit: 300.
+
 
 
 
