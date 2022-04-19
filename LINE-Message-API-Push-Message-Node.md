@@ -70,7 +70,7 @@ Result from push message by using `msg` object.
 > payload = *&lt;Error message&gt;*
 
 ### Examples
-After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-push-message-examples'.
+After install package, see usage examples at Node-RED Import menu at `node-red-contrib-node-line-api`, then `line-push-message-examples`.
 
 ### More details
 
