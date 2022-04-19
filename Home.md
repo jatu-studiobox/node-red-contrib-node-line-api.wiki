@@ -15,8 +15,8 @@
 * [LINE Messaging API Configuration Node](./LINE-Messaging-API-Configuration-Node)
 * [LINE Webhook Node](./LINE-Webhook-Node)
 * [LINE ReplyToken Provider Node](./LINE-ReplyToken-Provider-Node)
-* [LINE RMessaging API Quick Reply Item Node](./LINE-Message-API-Quick-Reply-Item-Node)
-* [LINE RMessaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node)
+* [LINE Messaging API Quick Reply Item Node](./LINE-Message-API-Quick-Reply-Item-Node)
+* [LINE Messaging API Quick Reply Collector Node](./LINE-Message-API-Quick-Reply-Collector-Node)
 
 ### Create LINE Notify
 
