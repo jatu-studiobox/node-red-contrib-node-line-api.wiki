@@ -15,6 +15,7 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 ![config1](https://user-images.githubusercontent.com/43282496/163984513-24659775-11fd-44ce-bc4a-36649135ea58.png)
 
  * **Use/Don't use Quick Reply Item**. Use for need to use this Quick Reply Item, the other hand not use if don't need to use this Quick Reply Item. Default value is 'Use'.
+ * **Action**. Types of actions for bot to take when a user taps a button or an image in a message. There are `Postback`, `Message`, `URI`, `Datetime picker`, `Camera`, `Camera roll` and `Location`.
  * **Image URL**. *(Optional)* Icon for displaying on Quick Reply buttons. Icon URL must use https, file type PNG and aspectRatio 1:1 (or rectangle).
  * **Label**. Label on quick reply buttons. Max character limit: 20.
 
