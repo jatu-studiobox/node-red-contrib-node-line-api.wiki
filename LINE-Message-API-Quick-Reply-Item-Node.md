@@ -32,6 +32,15 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
  * **URL**. URL opened when the action is performed. Max character limit: 1000.
  * **URL Desktop**. URL opened on LINE for macOS and Windows when the action is performed. Max character limit: 1000.
 
+The available schemes are `http`, `https` and `tel`.
+<br/>Ex1. http://www.domainname.com
+<br/>Ex2. https://www.domainname.com
+<br/>Ex3. tel:0909990099 [9-10 digits]
+<br/><a href="https://developers.line.biz/en/docs/messaging-api/using-line-url-scheme/" target="_black">See Using LINE features with the LINE URL scheme</a>
+
+`2.3` Configuration for `Postback` Action 
+
+
 
 8. Run workflow
 
