@@ -66,7 +66,7 @@ Result from reply message by using `msg` object.
 > payload = *&lt;Error message&gt;*
 
 ### Examples
-After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-reply-message-examples'. There are using 'function' node for managing events message from LINE Webhook Node too.
+After install package, see usage examples at Node-RED Import menu at `node-red-contrib-node-line-api`, then `line-reply-message-examples`. There are using 'function' node for managing events message from LINE Webhook Node too.
 
 ### More details
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-reply-message">LINE Messaging API (Send reply message) Document</a>.
