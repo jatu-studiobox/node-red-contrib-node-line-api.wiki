@@ -32,7 +32,7 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 ![config3](https://user-images.githubusercontent.com/43282496/163990501-97a5db7a-2eb9-4e53-b0fb-748bcedde25e.png)
 
  * **URL**. URL opened when the action is performed. Max character limit: 1000.
- * **URL Desktop**. URL opened on LINE for macOS and Windows when the action is performed. Max character limit: 1000.
+ * **URL Desktop**. *(Optional)* URL opened on LINE for macOS and Windows when the action is performed. Max character limit: 1000.
 
 The available schemes are `http`, `https` and `tel`.
 <br/>Ex1. http://www.domainname.com
@@ -47,8 +47,15 @@ The available schemes are `http`, `https` and `tel`.
  * **Data**. String returned via webhook in the `postback.data` property of the <a href="https://developers.line.biz/en/reference/messaging-api/#postback-event" target="_blank">postback event</a>. Max character limit: 300.
  * **Display Text**. Text displayed in the chat as a message sent by the user when the action is performed. Max character limit: 300.
 
+`2.4` Additional configuration for `Datetime picker` Action 
 
+![config5](https://user-images.githubusercontent.com/43282496/163993955-2d62cd17-24ea-49d4-90f0-056426800577.png)
 
+ * **Data**. String returned via webhook in the `postback.data` property of the <a href="https://developers.line.biz/en/reference/messaging-api/#postback-event" target="_blank">postback event</a>. Max character limit: 300.
+ * **Mode**. Action mode.<br />
+`Date`: Pick date<br />
+`Time`: Pick time<br />
+`Datetime`: Pick date and time
 
 8. Run workflow
 
