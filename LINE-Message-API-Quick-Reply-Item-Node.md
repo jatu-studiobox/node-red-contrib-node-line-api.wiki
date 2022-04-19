@@ -8,6 +8,8 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 1. Add this node work with LINE Messaging API flow. 
 
+![add-quick-reply](https://user-images.githubusercontent.com/43282496/163980184-d83e0de7-5576-4e2d-a4c6-a62ca1e4bafb.png)
+
 3. Add Messaging API Channel to LINE application.
 
 4. Find User IDs or Group IDs for push message. Go to [How to find User Id, Group Id or replyToken for testing Messaging API](./How-to-find-User-Id,-Group-Id-or-replyToken-for-testing-Messaging-API) for easy finding.
