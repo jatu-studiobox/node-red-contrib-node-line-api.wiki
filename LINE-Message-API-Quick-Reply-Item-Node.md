@@ -6,11 +6,11 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 ### Usage
 
-1. Add this node work with LINE Messaging API flow. 
+`1.` Add this node work with LINE Messaging API flow. 
 
 ![add-quick-reply](https://user-images.githubusercontent.com/43282496/163980184-d83e0de7-5576-4e2d-a4c6-a62ca1e4bafb.png)
 
-2. Setup Node values
+`2.` Setup Node values
 
 ![config1](https://user-images.githubusercontent.com/43282496/163984513-24659775-11fd-44ce-bc4a-36649135ea58.png)
 
@@ -19,7 +19,7 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
  * **Image URL**. *(Optional)* Icon for displaying on Quick Reply buttons. Icon URL must use https, file type PNG and aspectRatio 1:1 (or rectangle).
  * **Label**. Label on quick reply buttons. Max character limit: 20.
 
-   2.1 Configuration for `Message` Action 
+`2.1` Configuration for `Message` Action 
 
 ![config2](https://user-images.githubusercontent.com/43282496/163987817-cf775650-1757-4a8d-86b3-edca31ff4d94.png)
 
