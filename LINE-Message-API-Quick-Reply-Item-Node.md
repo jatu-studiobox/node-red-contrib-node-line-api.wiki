@@ -10,11 +10,7 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
 
 ![add-quick-reply](https://user-images.githubusercontent.com/43282496/163980184-d83e0de7-5576-4e2d-a4c6-a62ca1e4bafb.png)
 
-2. Configure this node.
-
-![push-config](https://user-images.githubusercontent.com/43282496/160619414-272c9aa1-c3b6-4143-bf57-c0456157eb06.png)
-
-7. Setup Node values
+2. Setup Node values
 
 ![push-destination](https://user-images.githubusercontent.com/43282496/160624831-75adf22a-0ddc-4e14-9dd3-59d0cb6e54c5.png)
 
