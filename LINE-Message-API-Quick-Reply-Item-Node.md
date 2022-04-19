@@ -56,6 +56,13 @@ The available schemes are `http`, `https` and `tel`.
 `Date`: Pick date<br />
 `Time`: Pick time<br />
 `Datetime`: Pick date and time
+ * **Initial**. *(Optional)* Initial value of date or time.
+ * **Min**. *(Optional)* Smallest date or time value that can be selected. Must be less than the `Max` value.
+ * **Max**. *(Optional)* Largest date or time value that can be selected. Must be greater than the `Min` value.
+
+
+
+
 
 8. Run workflow
 
