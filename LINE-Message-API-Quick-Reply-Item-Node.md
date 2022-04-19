@@ -19,7 +19,8 @@ This node uses with LINE Quick Reply Collector Node [LINE Messaging API Quick Re
  * **Image URL**. *(Optional)* Icon for displaying on Quick Reply buttons. Icon URL must use https, file type PNG and aspectRatio 1:1 (or rectangle).
  * **Label**. Label on quick reply buttons. Max character limit: 20.
 
- 2.1 Configuration for `Message` Action 
+   2.1 Configuration for `Message` Action 
+
 ![config2](https://user-images.githubusercontent.com/43282496/163987817-cf775650-1757-4a8d-86b3-edca31ff4d94.png)
 
 
