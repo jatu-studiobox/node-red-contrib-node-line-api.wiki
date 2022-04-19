@@ -71,7 +71,7 @@ Result from multicast message by using `msg` object.
 > payload = *&lt;Error message&gt;*
 
 ### Examples
-After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-multicast-message-examples'.
+After install package, see usage examples at Node-RED Import menu at `node-red-contrib-node-line-api`, then `line-multicast-message-examples`.
 
 ### More details
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#send-multicast-message">LINE Messaging API (Multicast Message) Document</a>.
