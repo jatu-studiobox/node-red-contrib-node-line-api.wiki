@@ -16,7 +16,7 @@ This node uses together with [LINE Messaging API Quick Reply Item Node](./LINE-M
 
 ![config-collector](https://user-images.githubusercontent.com/43282496/164005621-21bc2e4a-f56b-4fa3-a5e6-af4b00b452fb.png)
 
- * **Number of items**. Number of items used. Maximum used is 13.
+ * **Number of items**. Number of Quick Reply Item Nodes used. Maximum used is 13.
 
 ### API Output
 Result from Quick Reply Collector node by using `msg` object. 
