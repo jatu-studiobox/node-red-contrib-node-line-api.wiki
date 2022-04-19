@@ -75,7 +75,7 @@ Using `msg` object.
 | payload           | `string`      | Result status message |
 
 ### Examples
-After install package, see usage examples at Node-RED Import menu at 'node-red-contrib-node-line-api', then 'line-notify-examples'.
+After install package, see usage examples at Node-RED Import menu at `node-red-contrib-node-line-api`, then `line-notify-examples`.
 
 ### More details
 * See more details at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a>.
