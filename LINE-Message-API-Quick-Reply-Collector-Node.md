@@ -18,13 +18,6 @@ This node uses together with [LINE Messaging API Quick Reply Item Node](./LINE-M
 
  * **Number of items**. Number of items used. Maximum used is 13.
 
-### API Input
-Uses `msg` object.
-
-| Property           | Mandatory  | Type             | Description |
-| ------------------ |:----------:|:----------------:| ----------- |
-| useQuickReplyItem  | No         | `boolean`        | Use/Not use QuickReply Item. <br/>*Remark*: Send value from API takes precedence node setting. |
-
 ### API Output
 Result from Quick Reply Collector node by using `msg` object. 
 
