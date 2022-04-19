@@ -45,6 +45,9 @@ Using *msg* object.
 | ----------------- |:-----------:| ----------- |
 | payload           | JSON object | Webhook events and an array of webhook event objects. |
 
+### Examples
+After install package, see usage examples at Node-RED Import menu at `node-red-contrib-node-line-api`, then `line-webhook-examples`.
+
 ### More details
 * This LINE Webhook Node use Channel Secret for accessing security.
 * See more details at <a target="_blank" href="https://developers.line.biz/en/reference/messaging-api/#webhooks">LINE Messaging API (Webhooks) Document</a>.
