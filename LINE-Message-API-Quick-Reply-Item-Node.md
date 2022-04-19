@@ -62,6 +62,8 @@ The available schemes are `http`, `https` and `tel`.
 
 The available schemes are `Min ≤ Initial ≤ Max`
 
+Date format is `dd/mm/yyyy`. Time format is `hh:mm`. Use 24h time.
+
 
 
 8. Run workflow
