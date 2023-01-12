@@ -1,6 +1,7 @@
 **Version 0.8.6**
 * Add emoji picker to Notify node (only text message)
-* Update @line/bot-sdk from v7.4.0 to v7.5.2
+* Update package @line/bot-sdk from v7.4.0 to v7.5.2
+* Update package axios from v0.25.0 to v1.2.2
 
 **Version 0.8.5**
 * Add Quick Reply operation nodes for Quick Reply feature.
