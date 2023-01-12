@@ -1,3 +1,6 @@
+**Version 0.8.6**
+* Add emoji picker to Notify node (only text message)
+
 **Version 0.8.5**
 * Add Quick Reply operation nodes for Quick Reply feature.
 * Add Quick Reply feature to Push, Multicast, Broadcast, Reply Message Nodes.
