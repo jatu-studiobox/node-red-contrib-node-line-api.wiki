@@ -34,8 +34,9 @@ Configure nodes before use.
 
 ![select mode](https://user-images.githubusercontent.com/43282496/212539240-58252b43-be19-4911-affa-49d5f4f22814.png)
 
-* **Uncheck** : Use data from manual input (default)
 * **Check** : Use data from flow
+* **Uncheck** : Use data from manual input (default)
+
 
 4. Node settings
 
