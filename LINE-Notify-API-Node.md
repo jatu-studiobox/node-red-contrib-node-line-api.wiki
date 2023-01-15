@@ -42,9 +42,11 @@ Configure nodes before use.
 ## Manual input data mode
 Default mode. Using data from manual input for publish message to LINE Notify.
 
-### Input
+### Inputs
 
 #### Tab [ Message ]
+
+
 
 5. **Don't use external data** **case**, it use data from input below.
 
