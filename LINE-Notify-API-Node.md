@@ -1,6 +1,15 @@
 ![notify-node](https://user-images.githubusercontent.com/43282496/160648474-3f77214a-cf24-45ec-b1ed-81ec68887ac0.png)
 
-NODE-RED node for sending message notification to LINE Notify. You can use LINE notify API through this Node, include uploading image file.
+NODE-RED node for publish message notification to LINE Notify. You can use LINE notify API through this Node, include uploading image file.
+
+Three types of messages can be sent.
+1. Text
+2. Images
+3. Sticker
+
+Two modes of usage node can be set.
+1. Manual input data
+2. Use data from flow
 
 ### Usage
 1. Create and obtain an Access Token at <a href="https://notify-bot.line.me/" target="_blank">LINE Notify</a> official website.
