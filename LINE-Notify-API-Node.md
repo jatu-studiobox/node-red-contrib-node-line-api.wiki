@@ -52,6 +52,12 @@ Default mode. Using data from manual input for publish message to LINE Notify.
 | --------------- |:---------------------------------------------:|:-------------:| ----------- |
 | Message         | Yes                                           | `string`      | message to publish. 1000 characters max |
 
+Addtional emoji picker for text message tab.
+
+![emoji-picker 1](https://user-images.githubusercontent.com/43282496/212545318-1956db9b-987e-4782-aa71-46696b1b3fd9.png)
+
+![emoji-picker 2](https://user-images.githubusercontent.com/43282496/212545348-6d5f1818-daab-4ecd-ab8a-d91448853c40.png)
+
 #### Tab [ Image ]
 
 ![tab image](https://user-images.githubusercontent.com/43282496/212543142-1c31562a-02b1-48ec-83e5-9c01b543455d.png)
