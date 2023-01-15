@@ -11,12 +11,18 @@ Two modes of usage node can be set.
 1. Manual input data
 2. Use data from flow
 
-### Usage
+### Initial usage
 1. Create and obtain an Access Token at <a href="https://notify-bot.line.me/" target="_blank">LINE Notify</a> official website.
 
 2. Add LINE Notify Node in Node-RED workspace.
 
-3. Setup Access Token at LINE Notify API Node.
+### Node settings
+Configure nodes before use.
+
+1. Setup Access Token at LINE Notify API Node.
+
+![Access token](https://user-images.githubusercontent.com/43282496/212538733-0613dda9-306e-4131-9ece-75b1bf7773a1.png)
+
 
 ![notify-config](https://user-images.githubusercontent.com/43282496/160649778-f4cf4f9b-13f9-463f-b012-dc85008a5987.png)
 
