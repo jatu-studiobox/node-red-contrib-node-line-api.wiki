@@ -11,7 +11,7 @@ NODE-RED node for sending message notification to LINE Notify. You can use LINE 
 
 ![notify-config](https://user-images.githubusercontent.com/43282496/160649778-f4cf4f9b-13f9-463f-b012-dc85008a5987.png)
 
-4. Setup Node values
+4. Node settings
 
 ![notify-useexternal](https://user-images.githubusercontent.com/43282496/160653198-bc8a0224-fa47-4762-b3d0-d1e731cad34b.png)
 
