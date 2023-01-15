@@ -72,9 +72,24 @@ Default mode. Using data from manual input for publish message to LINE Notify.
 | --------------- |:---------------------------------------------:|:-------------:| ----------- |
 | Use Sticker     | Yes                                           | `boolean`     | specify true/false to publish sticker to LINE Notify. |
 | Package ID      | Yes (if choose Use Sticker option)            | `number`      | LINE Package Id of sticker Id. |
-| Sticker ID      | Yes (if choose Use Sticker option)            | `number `     | LINE Sticker Id. |
+| Sticker ID      | Yes (if choose Use Sticker option)            | `number`     | LINE Sticker Id. |
 
+### Outputs
+output properties is underneath `msg` object. 
 
+#### 1. Standard output
+
+| Property          | Type          | Description                    |
+| ----------------- |:-------------:| ------------------------------ |
+| status            | `number`      | standard result status code    |
+| payload           | `string`      | result message                 |
+
+#### 2. Standard error
+
+| Property          | Type          | Description                    |
+| ----------------- |:-------------:| ------------------------------ |
+| status            | `number`      | standard error code            |
+| payload           | `string`      | standard error message         |
 
 
 6. Run workflow
