@@ -25,7 +25,9 @@ Configure nodes before use.
 
 2. Determined that user doesn't receive or receives Push Notification at LINE Notify when the message is sent.
 
-![push notification](https://user-images.githubusercontent.com/43282496/212538981-f3841684-788d-45b5-a790-c259702b3000.png)
+![line push notification](https://user-images.githubusercontent.com/43282496/212540183-8798b4e7-3556-4e2c-87d6-0222a348608c.png)
+
+![setting push notification](https://user-images.githubusercontent.com/43282496/212538981-f3841684-788d-45b5-a790-c259702b3000.png)
 
 * **Check** : user doesn't receive Push Notification
 * **Uncheck** : user receives Push Notification
