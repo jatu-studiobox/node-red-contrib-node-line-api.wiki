@@ -39,6 +39,8 @@ Configure nodes before use.
 * **Check** : Use data from flow
 * **Uncheck** : Use data from manual input (default)
 
+## [1] Manual input data mode
+Default mode. Using data from manual input for publish message to LINE Notify.
 
 
 5. **Don't use external data** **case**, it use data from input below.
