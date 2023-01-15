@@ -40,15 +40,6 @@ Configure nodes before use.
 * **Uncheck** : Use data from manual input (default)
 
 
-4. Node settings
-
-![notify-useexternal](https://user-images.githubusercontent.com/43282496/160653198-bc8a0224-fa47-4762-b3d0-d1e731cad34b.png)
-
- * **Use/Don't use external data**. If use external data, it does not use data from Node Input.
-
-![notify-use-push](https://user-images.githubusercontent.com/43282496/160653817-f74351cd-3730-475d-af34-95a9c1a56318.png)
-
- * **Disabled Push Notification**, the user does/doesn't receive push notification when the message is sent.
 
 5. **Don't use external data** **case**, it use data from input below.
 
