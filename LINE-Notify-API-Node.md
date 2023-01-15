@@ -8,7 +8,7 @@ Three types of messages can be sent.
 3. Sticker
 
 Two modes of usage node can be set.
-1. Manual input data
+1. [Manual input data](#manual-input-data)
 2. Use data from flow
 
 ## Initial usage
