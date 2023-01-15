@@ -46,6 +46,11 @@ Default mode. Using data from manual input for publish message to LINE Notify.
 
 #### Tab [ Message ]
 
+![input message](https://user-images.githubusercontent.com/43282496/212542844-9d3b27d8-6e4f-4865-a3c3-04af3b108ce2.png)
+
+| Inputs          | Mandatory                                     | Type          | Description |
+| --------------- |:---------------------------------------------:|:-------------:| ----------- |
+| Message         | Yes                                           | `string`      | message to publish. 1000 characters max |
 
 
 5. **Don't use external data** **case**, it use data from input below.
