@@ -46,7 +46,7 @@ Default mode. Using data from manual input for publish message to LINE Notify.
 
 #### Tab [ Message ]
 
-![input message](https://user-images.githubusercontent.com/43282496/212542844-9d3b27d8-6e4f-4865-a3c3-04af3b108ce2.png)
+![tab message](https://user-images.githubusercontent.com/43282496/212542844-9d3b27d8-6e4f-4865-a3c3-04af3b108ce2.png)
 
 | Inputs          | Mandatory                                     | Type          | Description |
 | --------------- |:---------------------------------------------:|:-------------:| ----------- |
@@ -54,7 +54,7 @@ Default mode. Using data from manual input for publish message to LINE Notify.
 
 #### Tab [ Image ]
 
-![image tab](https://user-images.githubusercontent.com/43282496/212543142-1c31562a-02b1-48ec-83e5-9c01b543455d.png)
+![tab image](https://user-images.githubusercontent.com/43282496/212543142-1c31562a-02b1-48ec-83e5-9c01b543455d.png)
 
 | Inputs          | Mandatory                                     | Type          | Description |
 | --------------- |:---------------------------------------------:|:-------------:| ----------- |
@@ -64,15 +64,18 @@ Default mode. Using data from manual input for publish message to LINE Notify.
 
 *Remark* : Inputs 'Not use', 'Image URL' and 'Upload Image' have only one option able to use. So if choose one option, then other options have been cancelled.
 
+#### Tab [ Sticker ]
+
+![tab sticker](https://user-images.githubusercontent.com/43282496/212544593-85745c18-8bd9-48dd-948f-ca69444ab0c4.png)
+
+| Inputs          | Mandatory                                     | Type          | Description |
+| --------------- |:---------------------------------------------:|:-------------:| ----------- |
+| Use Sticker     | Yes                                           | `boolean`     | specify true/false to publish sticker to LINE Notify. |
+| Package ID      | Yes (if choose Use Sticker option)            | `number`      | LINE Package Id of sticker Id. |
+| Sticker ID      | Yes (if choose Use Sticker option)            | `number `     | LINE Sticker Id. |
 
 
-![notify-sticker](https://user-images.githubusercontent.com/43282496/160658565-02fd50f9-a1a4-4444-adeb-45b1e130133d.png)
 
- * **Use/Don't use Sticker**. Use or don't use sticker with LINE Notify..
-
-   * **Package ID**. LINE Package Id of sticker Id
-
-   * **Sticker ID**. LINE Sticker Id
 
 6. Run workflow
 
