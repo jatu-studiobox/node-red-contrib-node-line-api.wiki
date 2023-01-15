@@ -23,8 +23,19 @@ Configure nodes before use.
 
 ![Access token](https://user-images.githubusercontent.com/43282496/212538733-0613dda9-306e-4131-9ece-75b1bf7773a1.png)
 
+2. Determined that user doesn't receive or receives Push Notification at LINE Notify when the message is sent.
 
-![notify-config](https://user-images.githubusercontent.com/43282496/160649778-f4cf4f9b-13f9-463f-b012-dc85008a5987.png)
+![push notification](https://user-images.githubusercontent.com/43282496/212538981-f3841684-788d-45b5-a790-c259702b3000.png)
+
+* **Check** : user doesn't receive Push Notification
+* **Uncheck** : user receives Push Notification
+
+3. Choose usage data from flow or manual input data.
+
+![select mode](https://user-images.githubusercontent.com/43282496/212539240-58252b43-be19-4911-affa-49d5f4f22814.png)
+
+* **Uncheck** : Use data from manual input (default)
+* **Check** : Use data from flow
 
 4. Node settings
 
