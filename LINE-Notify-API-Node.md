@@ -52,14 +52,16 @@ Default mode. Using data from manual input for publish message to LINE Notify.
 | --------------- |:---------------------------------------------:|:-------------:| ----------- |
 | Message         | Yes                                           | `string`      | message to publish. 1000 characters max |
 
-#### Tab [ Image]
+#### Tab [ Image ]
 
 ![image tab](https://user-images.githubusercontent.com/43282496/212543142-1c31562a-02b1-48ec-83e5-9c01b543455d.png)
 
+| Inputs          | Mandatory                                     | Type          | Description |
+| --------------- |:---------------------------------------------:|:-------------:| ----------- |
+| Not use         | Yes                                           | `boolean`     | Not use image with LINE Notify. |
+| Image URL       | Yes                                           | `boolean`     | Use image URL with LINE Notify. |
+| Upload Image    | Yes                                           | `boolean`     | Use upload a image file to the LINE server. Should be an absolute path to upload image file, e.g. `C:\folder\image.jpg` <br/>*Remark : Support `.png` and `.jpg`* |
 
- * **Message**. Notification message.
-
-![notify-image](https://user-images.githubusercontent.com/43282496/160656646-ddb8a9bc-13bb-4456-a0a7-2a37366e6587.png)
 
  * **Not use**. Not use image with LINE Notify.
 
