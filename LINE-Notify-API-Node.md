@@ -9,7 +9,7 @@ Three types of messages can be sent.
 
 Two modes of usage node can be set.
 1. [Manual input data](#manual-input-data-mode)
-2. [Use data from flow](#use-data-from-flow)
+2. [Use data from flow](#use-data-from-flow-mode)
 
 ## Initial usage
 1. Create and obtain an Access Token at <a href="https://notify-bot.line.me/" target="_blank">LINE Notify</a> official website.
@@ -98,7 +98,7 @@ output properties is underneath `msg` object.
 | payload           | `string`      | standard error message         |
 
 
-## Use data from flow
+## Use data from flow mode
 Using data from flow for publish message to LINE Notify
 
 ### Inputs
