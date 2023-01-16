@@ -98,36 +98,56 @@ output properties is underneath `msg` object.
 | payload           | `string`      | standard error message         |
 
 
-6. Run workflow
+## Use data from flow
+Using data from flow for publish message to LINE Notify
 
-7. Check result.
+### Inputs
 
-### API Input
-When setup node values to **'Use external data'**, it uses `msg` object instead node input.
+`msg` object is main used for this LINE Notify node. All input properties is underneath `msg` object. Such as, `msg.payload`.
 
 | Property          | Mandatory                                     | Type          | Description |
 | ----------------- |:---------------------------------------------:|:-------------:| ----------- |
-| payload           | Yes                                           | `string`      | Notification message. 1000 characters max. |
-| useImageUrl       | No (*If not send, automated set to `false`*)  | `boolean`     | `true` : Use image URL with LINE Notify. Additional `imageFullsizeUrl` and `imageThumbnailUrl` must be specified.<br />`false` : Not use image URL with LINE Notify. |
-| imageFullsizeUrl  | No (*Yes, if useImageUrl is `true`*)          | `string`      | Image URL. Maximum size of 2048×2048px JPEG.  |
-| imageThumbnailUrl | No (*Yes, if useImageUrl is `true`*)          | `string`      | Image URL. Maximum size of 240×240px JPEG.    |
-| useImageFile      | No (*If not send, automated set to `false`*)  | `boolean`     | `true` : Upload a image file to the LINE server. Additional `imageFile` must be specified.<br />`false` : Not upload a image file to the LINE server.|
-| imageFile         | No (*Yes, if useImageFile is `true`*)         | `string`      | Should be an absolute path to upload image file, e.g. `C:\folder\image.jpg` (Support `.png` and `.jpg`)<br />If you specified all `imageFullsizeUrl`, `imageThumbnailUrl` and `imageFile`. The `imageFile` takes precedence. See more detail at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a> |
-| useSticker        | No (*If not send, automated set to `false`*)  | `boolean`     | `true` : Use sticker with LINE Notify. Additional `stickerPackageId` and `stickerId` must be specified.<br />`false` : Not use sticker with LINE Notify. |
+| payload           | Yes                                           | `string`      | the payload of the message to publish. 1000 characters max |
+| useImageUrl       | No                                            | `boolean`     | specify true/false to publish image URL to LINE Notify. |
+| imageFullsizeUrl  | No                                            | `string`      | image fullsize URL to publish. Maximum size of 2048×2048px JPEG |
+| imageThumbnailUrl | No                                            | `string`      | image thumbnail URL to publish. Maximum size of 240×240px JPEG |
+| useImageFile      | No                                            | `boolean`     | specify true/false to use upload a image file to the LINE server. |
+| imageFile         | No                                            | `string`      | image to upload. Should be an absolute path to upload image file, e.g. C:\folder\image.jpg (Support .png and .jpg) |
+| useSticker        | No                                            | `boolean`     | specify true/false to publish sticker to LINE Notify. |
 | stickerId         | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
 | stickerPackageId  | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Package Id of sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
 
-### API Output
-Using `msg` object. 
+**Detail** :
 
-| Property          | Type          | Description           |
-| ----------------- |:-------------:| --------------------- |
-| status            | `number`      | Result status code    |
-| payload           | `string`      | Result status message |
+* `msg.useImageUrl` is optional. If it does not sent from flow, this means not publish image url to LINE Notify. Likewise, if `msg.useImageUrl` is true, `msg.imageFullsizeUrl` and `msg.imageThumbnailUrl` must be specified.
 
-### Examples
+* `msg.useImageFile` is optional. If it does not sent from flow, this means not upload image file to LINE server. Likewise, if `msg.useImageFile` is true, `msg.imageFile` must be specified.
+
+* If you specified all `msg.imageFullsizeUrl`, `msg.imageThumbnailUrl` and `msg.imageFile`, the `msg.imageFile` takes precedence. See more detail at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a>
+
+* `msg.useSticker` is optional. If it does not sent from flow, this means not publish sticker to LINE Notify. Likewise, if `msg.useSticker` is true, `msg.stickerId` and `msg.stickerPackageId` must be specified.
+
+### Outputs
+output properties is underneath `msg` object. 
+
+#### 1. Standard output
+
+| Property          | Type          | Description                    |
+| ----------------- |:-------------:| ------------------------------ |
+| status            | `number`      | standard result status code    |
+| payload           | `string`      | result message                 |
+
+#### 2. Standard error
+
+| Property          | Type          | Description                    |
+| ----------------- |:-------------:| ------------------------------ |
+| status            | `number`      | standard error code            |
+| payload           | `string`      | standard error message         |
+
+### Examples usage
 After install package, see usage examples at Node-RED Import menu at `node-red-contrib-node-line-api`, then `line-notify-examples`.
 
 ### More details
+* Obtain LINE Notify Access Token at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a>.
 * See more details at <a href="https://notify-bot.line.me/doc/en/" target="_blank">LINE Notify API Document</a>.
 * See more details about Sticker ID and Package ID at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a>.
