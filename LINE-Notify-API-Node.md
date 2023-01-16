@@ -105,17 +105,17 @@ Using data from flow for publish message to LINE Notify
 
 `msg` object is main used for this LINE Notify node. All input properties is underneath `msg` object. Such as, `msg.payload`.
 
-| Property          | Mandatory                                     | Type          | Description |
-| ----------------- |:---------------------------------------------:|:-------------:| ----------- |
-| payload           | Yes                                           | `string`      | the payload of the message to publish. 1000 characters max |
-| useImageUrl       | No                                            | `boolean`     | specify true/false to publish image URL to LINE Notify. |
-| imageFullsizeUrl  | No                                            | `string`      | image fullsize URL to publish. Maximum size of 2048×2048px JPEG |
-| imageThumbnailUrl | No                                            | `string`      | image thumbnail URL to publish. Maximum size of 240×240px JPEG |
-| useImageFile      | No                                            | `boolean`     | specify true/false to use upload a image file to the LINE server. |
-| imageFile         | No                                            | `string`      | image to upload. Should be an absolute path to upload image file, e.g. C:\folder\image.jpg (Support .png and .jpg) |
-| useSticker        | No                                            | `boolean`     | specify true/false to publish sticker to LINE Notify. |
-| stickerId         | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
-| stickerPackageId  | No (*Yes, if useSticker is `true`*)           | `number`      | LINE Package Id of sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
+| Property          | Mandatory | Type      | Description |
+| ----------------- |:---------:|:---------:| ----------- |
+| payload           | Yes       | `string`  | the payload of the message to publish. 1000 characters max |
+| useImageUrl       | No        | `boolean` | specify true/false to publish image URL to LINE Notify. |
+| imageFullsizeUrl  | No        | `string`  | image fullsize URL to publish. Maximum size of 2048×2048px JPEG |
+| imageThumbnailUrl | No        | `string`  | image thumbnail URL to publish. Maximum size of 240×240px JPEG |
+| useImageFile      | No        | `boolean` | specify true/false to use upload a image file to the LINE server. |
+| imageFile         | No        | `string`  | image to upload. Should be an absolute path to upload image file, e.g. C:\folder\image.jpg (Support .png and .jpg) |
+| useSticker        | No        | `boolean` | specify true/false to publish sticker to LINE Notify. |
+| stickerId         | No        | `number`  | LINE Sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
+| stickerPackageId  | No        | `number`  | LINE Package Id of sticker Id. See more details at <a href="https://developers.line.biz/en/docs/messaging-api/sticker-list/" target="_blank">LINE List of available stickers</a> |
 
 **Detail** :
 
