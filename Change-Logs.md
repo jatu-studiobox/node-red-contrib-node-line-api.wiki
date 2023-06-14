@@ -1,3 +1,6 @@
+**Version 0.8.7**
+* Fix upload image file on linux
+
 **Version 0.8.6**
 * Add emoji picker feature to LINE Notify API node (text message only)
 * Update used package @line/bot-sdk from v7.4.0 to v7.5.2 and axios from v0.25.0 to v1.2.2
