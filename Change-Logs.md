@@ -1,4 +1,7 @@
 **Version 0.8.7**
+* Update readme file
+
+**Version 0.8.7**
 * Fix upload image file on linux
 
 **Version 0.8.6**
