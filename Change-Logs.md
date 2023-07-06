@@ -1,3 +1,6 @@
+**Version 0.8.10**
+* Update readme file
+
 **Version 0.8.9**
 * Update readme file
 
